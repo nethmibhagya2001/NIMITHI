@@ -1,0 +1,150 @@
+{
+  "periods": {
+    "train": [
+      "2003-01-01",
+      "2019-05-22"
+    ],
+    "tune": [
+      "2019-05-25",
+      "2022-12-31"
+    ],
+    "test": [
+      "2023-01-03",
+      "2026-09-14"
+    ]
+  },
+  "flood": {
+    "positive_rows": {
+      "train": 2547,
+      "tune": 702,
+      "test": 672
+    },
+    "past_only": {
+      "model": {
+        "pr_auc": 0.134,
+        "events_warned": "169/224",
+        "event_recall": 0.754,
+        "day_recall": 0.588,
+        "false_alarm_ratio": 0.885,
+        "csi": 0.106,
+        "brier": 0.02103
+      },
+      "simple_rule": {
+        "rule": "rain_3d >= 30 mm",
+        "pr_auc": 0.104,
+        "events_warned": "165/224",
+        "event_recall": 0.737,
+        "day_recall": 0.573,
+        "false_alarm_ratio": 0.909,
+        "csi": 0.085
+      },
+      "risk_levels": {
+        "yellow": 0.010735780012696199,
+        "amber": 0.05243478914543306,
+        "red": 0.18343132737046264
+      }
+    },
+    "with_forecast": {
+      "model": {
+        "pr_auc": 0.208,
+        "events_warned": "159/224",
+        "event_recall": 0.71,
+        "day_recall": 0.548,
+        "false_alarm_ratio": 0.847,
+        "csi": 0.136,
+        "brier": 0.02003
+      },
+      "simple_rule": {
+        "rule": "fc_rain_next_3d >= 36 mm",
+        "pr_auc": 0.183,
+        "events_warned": "167/224",
+        "event_recall": 0.746,
+        "day_recall": 0.618,
+        "false_alarm_ratio": 0.881,
+        "csi": 0.111
+      },
+      "risk_levels": {
+        "yellow": 0.01158592555054298,
+        "amber": 0.07240814143509146,
+        "red": 0.3624699286555734
+      }
+    },
+    "top_features": {
+      "fc_rain_next_3d": 0.2074,
+      "rain_30d": 0.1,
+      "month_cos": 0.0648,
+      "rain_max_7d": 0.0484,
+      "wetness_index": 0.027,
+      "rain_7d": 0.0232,
+      "rain_14d": 0.0213,
+      "month_sin": 0.0175
+    }
+  },
+  "landslide": {
+    "positive_rows": {
+      "train": 1458,
+      "tune": 162,
+      "test": 117
+    },
+    "past_only": {
+      "model": {
+        "pr_auc": 0.049,
+        "events_warned": "18/39",
+        "event_recall": 0.462,
+        "day_recall": 0.342,
+        "false_alarm_ratio": 0.962,
+        "csi": 0.036,
+        "brier": 0.00688
+      },
+      "simple_rule": {
+        "rule": "rain_3d >= 30 mm",
+        "pr_auc": 0.071,
+        "events_warned": "32/39",
+        "event_recall": 0.821,
+        "day_recall": 0.701,
+        "false_alarm_ratio": 0.974,
+        "csi": 0.026
+      },
+      "risk_levels": {
+        "yellow": 0.0034862755676272,
+        "amber": 0.028376102499120516,
+        "red": 0.06428337259479529
+      }
+    },
+    "with_forecast": {
+      "model": {
+        "pr_auc": 0.097,
+        "events_warned": "26/39",
+        "event_recall": 0.667,
+        "day_recall": 0.47,
+        "false_alarm_ratio": 0.931,
+        "csi": 0.064,
+        "brier": 0.00675
+      },
+      "simple_rule": {
+        "rule": "fc_rain_next_3d >= 39 mm",
+        "pr_auc": 0.166,
+        "events_warned": "34/39",
+        "event_recall": 0.872,
+        "day_recall": 0.709,
+        "false_alarm_ratio": 0.964,
+        "csi": 0.036
+      },
+      "risk_levels": {
+        "yellow": 0.00420049974435159,
+        "amber": 0.03771653501847697,
+        "red": 0.09571220460593469
+      }
+    },
+    "top_features": {
+      "wetness_index": 0.0684,
+      "fc_rain_next_3d": 0.0625,
+      "rain_14d": 0.0606,
+      "fc_rain_next_1d": 0.0525,
+      "past_event_rate": 0.0487,
+      "fc_rain_max_1d": 0.0334,
+      "rain_max_7d": 0.0332,
+      "rain_1d": 0.0249
+    }
+  }
+}

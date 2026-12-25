@@ -1,0 +1,189 @@
+{
+  "split": "random_months",
+  "flood": {
+    "positive_rows": {
+      "train": 10005,
+      "tune": 1756,
+      "test": 1761
+    },
+    "past_only": {
+      "model": {
+        "pr_auc": 0.066,
+        "events_warned": "220/614",
+        "event_recall": 0.358,
+        "day_recall": 0.255,
+        "false_alarm_ratio": 0.939,
+        "csi": 0.052,
+        "caught_in_top_5pct": 0.439
+      },
+      "simple_rule": {
+        "rule": "rain_3d >= 36 mm",
+        "pr_auc": 0.034,
+        "events_warned": "414/614",
+        "event_recall": 0.674,
+        "day_recall": 0.538,
+        "false_alarm_ratio": 0.979,
+        "csi": 0.02,
+        "caught_in_top_5pct": 0.352
+      },
+      "risk_levels": {
+        "yellow": 0.0027400411447630604,
+        "amber": 0.030189421952597273,
+        "red": 0.2477317380966773
+      },
+      "errors": {
+        "train": {
+          "mae": 0.009049559249234273,
+          "rmse": 0.07108387362314542,
+          "r2": 0.07422821105638111
+        },
+        "tune": {
+          "mae": 0.008772005722957074,
+          "rmse": 0.06609951862283629,
+          "r2": 0.02255300010734107
+        },
+        "test": {
+          "mae": 0.008251038818993873,
+          "rmse": 0.06820884011075985,
+          "r2": 0.028385079621267018
+        }
+      }
+    },
+    "with_forecast": {
+      "model": {
+        "pr_auc": 0.093,
+        "events_warned": "241/614",
+        "event_recall": 0.393,
+        "day_recall": 0.299,
+        "false_alarm_ratio": 0.908,
+        "csi": 0.076,
+        "caught_in_top_5pct": 0.578
+      },
+      "simple_rule": {
+        "rule": "fc_rain_next_3d >= 62 mm",
+        "pr_auc": 0.041,
+        "events_warned": "299/614",
+        "event_recall": 0.487,
+        "day_recall": 0.378,
+        "false_alarm_ratio": 0.958,
+        "csi": 0.039,
+        "caught_in_top_5pct": 0.404
+      },
+      "risk_levels": {
+        "yellow": 0.003168536075836773,
+        "amber": 0.03288614410937821,
+        "red": 0.2795053894318218
+      },
+      "errors": {
+        "train": {
+          "mae": 0.008474573607871095,
+          "rmse": 0.06903996191878131,
+          "r2": 0.12670121382017963
+        },
+        "tune": {
+          "mae": 0.008611320714522539,
+          "rmse": 0.06555977859673665,
+          "r2": 0.03845064466891379
+        },
+        "test": {
+          "mae": 0.007713717558004525,
+          "rmse": 0.06761311285542279,
+          "r2": 0.04528288436305772
+        }
+      }
+    }
+  },
+  "landslide": {
+    "positive_rows": {
+      "train": 2020,
+      "tune": 609,
+      "test": 363
+    },
+    "past_only": {
+      "model": {
+        "pr_auc": 0.014,
+        "events_warned": "60/125",
+        "event_recall": 0.48,
+        "day_recall": 0.399,
+        "false_alarm_ratio": 0.988,
+        "csi": 0.012,
+        "caught_in_top_5pct": 0.388
+      },
+      "simple_rule": {
+        "rule": "rain_3d >= 51 mm",
+        "pr_auc": 0.007,
+        "events_warned": "51/125",
+        "event_recall": 0.408,
+        "day_recall": 0.322,
+        "false_alarm_ratio": 0.993,
+        "csi": 0.007,
+        "caught_in_top_5pct": 0.253
+      },
+      "risk_levels": {
+        "yellow": 0.0027431800479895594,
+        "amber": 0.010580483793063082,
+        "red": 0.31076750841201
+      },
+      "errors": {
+        "train": {
+          "mae": 0.004282119647036623,
+          "rmse": 0.040433199050383645,
+          "r2": 0.07109274589424208
+        },
+        "tune": {
+          "mae": 0.004890826506265663,
+          "rmse": 0.04957677601095017,
+          "r2": 0.005328713201616653
+        },
+        "test": {
+          "mae": 0.003995655092153303,
+          "rmse": 0.03971070024016029,
+          "r2": -0.000490393528697286
+        }
+      }
+    },
+    "with_forecast": {
+      "model": {
+        "pr_auc": 0.022,
+        "events_warned": "64/125",
+        "event_recall": 0.512,
+        "day_recall": 0.444,
+        "false_alarm_ratio": 0.987,
+        "csi": 0.013,
+        "caught_in_top_5pct": 0.424
+      },
+      "simple_rule": {
+        "rule": "fc_rain_next_3d >= 48 mm",
+        "pr_auc": 0.012,
+        "events_warned": "68/125",
+        "event_recall": 0.544,
+        "day_recall": 0.424,
+        "false_alarm_ratio": 0.992,
+        "csi": 0.007,
+        "caught_in_top_5pct": 0.3
+      },
+      "risk_levels": {
+        "yellow": 0.00255762777075527,
+        "amber": 0.009812789383097398,
+        "red": 0.3043640890320128
+      },
+      "errors": {
+        "train": {
+          "mae": 0.004145841030192063,
+          "rmse": 0.040073936987338285,
+          "r2": 0.0875266929537879
+        },
+        "tune": {
+          "mae": 0.004883443263654544,
+          "rmse": 0.04952629338265613,
+          "r2": 0.007353373106101957
+        },
+        "test": {
+          "mae": 0.003883326472587074,
+          "rmse": 0.03965047206826343,
+          "r2": 0.0025421398389109395
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,3 @@
+time,hazard,split,mae,rmse,r2,accuracy,recall,precision,f1,auc_train,auc_test,pr_auc,found_top5pct,simple_rule_top5pct,best_round,tune_error_rise,balanced_accuracy
+2026-12-25 15:31,flood,random_months,0.0077,0.0676,0.0453,0.9824,0.2993,0.0918,0.1405,0.9578,0.9101,0.0925,0.5775,0.4037,250,0.0,0.6425
+2026-12-25 15:31,landslide,random_months,0.0039,0.0397,0.0025,0.9457,0.4435,0.0129,0.0251,0.9797,0.8766,0.0224,0.4242,0.3003,98,0.9841,0.695

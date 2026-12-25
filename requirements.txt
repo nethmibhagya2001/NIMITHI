@@ -1,0 +1,8 @@
+pandas>=2.0
+numpy
+scikit-learn>=1.7
+joblib
+openpyxl
+requests
+pdfplumber
+matplotlib

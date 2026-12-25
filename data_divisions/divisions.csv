@@ -1,0 +1,331 @@
+division_id,district,division,latitude,longitude,area_km2
+Ampara / Addalaichenai,Ampara,Addalaichenai,7.26327,81.81194,75.0
+Ampara / Akkaraipattu,Ampara,Akkaraipattu,7.20742,81.78771,54.1
+Ampara / Alayadivembu,Ampara,Alayadivembu,7.1749,81.81604,70.2
+Ampara / Ampara,Ampara,Ampara,7.27372,81.59302,140.6
+Ampara / Damana,Ampara,Damana,7.12333,81.61936,493.2
+Ampara / Dehiattakandiya,Ampara,Dehiattakandiya,7.62036,81.0932,377.4
+Ampara / Irakkamam,Ampara,Irakkamam,7.24374,81.71693,67.8
+Ampara / Kalmunai,Ampara,Kalmunai,7.42605,81.81122,21.3
+Ampara / Karaitivu,Ampara,Karaitivu,7.37431,81.83389,10.2
+Ampara / Lahugala,Ampara,Lahugala,6.74533,81.71424,820.7
+Ampara / Mahaoya,Ampara,Mahaoya,7.54835,81.36715,686.2
+Ampara / Navithanveli,Ampara,Navithanveli,7.42381,81.75846,83.3
+Ampara / Nintavur,Ampara,Nintavur,7.32764,81.84086,36.2
+Ampara / Padiyathalawa,Ampara,Padiyathalawa,7.42687,81.25295,391.4
+Ampara / Pottuvil,Ampara,Pottuvil,6.94324,81.79807,311.6
+Ampara / Sainthamaruthu,Ampara,Sainthamaruthu,7.39202,81.83375,3.4
+Ampara / Sammanthurai,Ampara,Sammanthurai,7.33242,81.77348,109.8
+Ampara / Tirukkovil,Ampara,Tirukkovil,7.09621,81.78442,220.1
+Ampara / Uhana,Ampara,Uhana,7.39913,81.60382,539.9
+Anuradhapura / Galenbidunuwewa,Anuradhapura,Galenbidunuwewa,8.25878,80.71404,295.5
+Anuradhapura / Galnewa,Anuradhapura,Galnewa,8.01757,80.46591,139.9
+Anuradhapura / Horowpathana,Anuradhapura,Horowpathana,8.52,80.8316,842.0
+Anuradhapura / Ipalogama,Anuradhapura,Ipalogama,8.0721,80.52201,143.0
+Anuradhapura / Kahatagasdigiliya,Anuradhapura,Kahatagasdigiliya,8.44925,80.70845,374.2
+Anuradhapura / Kebithigollewa,Anuradhapura,Kebithigollewa,8.71096,80.68705,620.6
+Anuradhapura / Kekirawa,Anuradhapura,Kekirawa,8.05598,80.59694,350.1
+Anuradhapura / Mahawilachchiya,Anuradhapura,Mahawilachchiya,8.53175,80.16868,623.6
+Anuradhapura / Medawachchiya,Anuradhapura,Medawachchiya,8.5955,80.50199,494.6
+Anuradhapura / Mihinthale,Anuradhapura,Mihinthale,8.35167,80.5299,231.8
+Anuradhapura / Nachchaduwa,Anuradhapura,Nachchaduwa,8.24263,80.43877,111.2
+Anuradhapura / Nochchiyagama,Anuradhapura,Nochchiyagama,8.35149,80.11825,847.0
+Anuradhapura / Nuwaragam Palatha Central,Anuradhapura,Nuwaragam Palatha Central,8.41851,80.37101,405.4
+Anuradhapura / Nuwaragam Palatha East,Anuradhapura,Nuwaragam Palatha East,8.30928,80.4475,93.0
+Anuradhapura / Padaviya,Anuradhapura,Padaviya,8.83876,80.79861,250.2
+Anuradhapura / Palagala,Anuradhapura,Palagala,7.91134,80.5463,227.6
+Anuradhapura / Palugaswewa,Anuradhapura,Palugaswewa,8.09311,80.71546,207.6
+Anuradhapura / Rajanganaya,Anuradhapura,Rajanganaya,8.18201,80.17166,106.9
+Anuradhapura / Rambewa,Anuradhapura,Rambewa,8.49104,80.6045,309.4
+Anuradhapura / Thalawa,Anuradhapura,Thalawa,8.18944,80.38093,231.0
+Anuradhapura / Thambuththegama,Anuradhapura,Thambuththegama,8.14723,80.30722,114.5
+Anuradhapura / Thirappane,Anuradhapura,Thirappane,8.20899,80.54548,275.1
+Badulla / Badulla,Badulla,Badulla,6.98165,81.08905,49.2
+Badulla / Bandarawela,Badulla,Bandarawela,6.83271,81.02128,71.4
+Badulla / Ella,Badulla,Ella,6.86076,81.06221,110.4
+Badulla / Haldummulla,Badulla,Haldummulla,6.67773,81.00175,417.9
+Badulla / Hali-Ela,Badulla,Hali-Ela,6.95982,81.02637,171.3
+Badulla / Haputale,Badulla,Haputale,6.79877,80.94671,69.5
+Badulla / Kandeketiya,Badulla,Kandeketiya,7.1208,80.99912,151.9
+Badulla / Lunugala,Badulla,Lunugala,7.031,81.19809,144.1
+Badulla / Mahiyanganaya,Badulla,Mahiyanganaya,7.41853,81.0816,606.8
+Badulla / Meegahakiula,Badulla,Meegahakiula,7.14113,81.08159,109.6
+Badulla / Passara,Badulla,Passara,6.97684,81.15426,135.6
+Badulla / Rideemaliyadda,Badulla,Rideemaliyadda,7.28197,81.11856,440.6
+Badulla / Soranathota,Badulla,Soranathota,7.04403,81.05506,81.1
+Badulla / Uvaparanagama,Badulla,Uvaparanagama,6.98478,80.94683,138.7
+Badulla / Welimada,Badulla,Welimada,6.85289,80.89111,195.4
+Batticaloa / Eravur Pattu,Batticaloa,Eravur Pattu,7.67824,81.45732,621.2
+Batticaloa / Eravur Town,Batticaloa,Eravur Town,7.77126,81.60723,2.7
+Batticaloa / Kattankudy,Batticaloa,Kattankudy,7.68158,81.7288,5.6
+Batticaloa / Koralai Pattu,Batticaloa,Koralai Pattu,7.90992,81.54932,33.6
+Batticaloa / Koralai Pattu Central,Batticaloa,Koralai Pattu Central,7.92263,81.5237,8.7
+Batticaloa / Koralai Pattu North,Batticaloa,Koralai Pattu North,8.10099,81.38309,546.2
+Batticaloa / Koralai Pattu South,Batticaloa,Koralai Pattu South,7.86282,81.40091,609.3
+Batticaloa / Koralai Pattu West,Batticaloa,Koralai Pattu West,7.918,81.49772,24.1
+Batticaloa / Manmunai North,Batticaloa,Manmunai North,7.72355,81.68837,67.3
+Batticaloa / Manmunai Pattu,Batticaloa,Manmunai Pattu,7.63594,81.7527,32.8
+Batticaloa / Manmunai South & Eruvil Pattu,Batticaloa,Manmunai South & Eruvil Pattu,7.51607,81.79407,56.1
+Batticaloa / Manmunai South West,Batticaloa,Manmunai South West,7.58016,81.7142,156.8
+Batticaloa / Manmunai West,Batticaloa,Manmunai West,7.64132,81.60717,310.7
+Batticaloa / Porativu Pattu,Batticaloa,Porativu Pattu,7.48308,81.7128,170.7
+Colombo / Colombo,Colombo,Colombo,6.94705,79.86528,21.9
+Colombo / Dehiwala,Colombo,Dehiwala,6.85683,79.87156,8.5
+Colombo / Homagama,Colombo,Homagama,6.83635,80.02444,121.2
+Colombo / Kaduwela,Colombo,Kaduwela,6.90198,79.97277,87.4
+Colombo / Kesbewa,Colombo,Kesbewa,6.80477,79.92744,61.8
+Colombo / Kolonnawa,Colombo,Kolonnawa,6.93494,79.91471,26.1
+Colombo / Maharagama,Colombo,Maharagama,6.85581,79.94383,38.1
+Colombo / Moratuwa,Colombo,Moratuwa,6.7671,79.88657,19.4
+Colombo / Padukka,Colombo,Padukka,6.8292,80.12285,106.9
+Colombo / Ratmalana,Colombo,Ratmalana,6.82753,79.87917,12.9
+Colombo / Seethawaka,Colombo,Seethawaka,6.9199,80.1527,147.0
+Colombo / Sri Jayawardanapura Kotte,Colombo,Sri Jayawardanapura Kotte,6.8905,79.90084,16.4
+Colombo / Thimbirigasyaya,Colombo,Thimbirigasyaya,6.90298,79.86747,22.5
+Galle / Akmeemana,Galle,Akmeemana,6.0542,80.265,71.6
+Galle / Ambalangoda,Galle,Ambalangoda,6.20746,80.102,73.0
+Galle / Baddegama,Galle,Baddegama,6.13353,80.22125,113.5
+Galle / Balapitiya,Galle,Balapitiya,6.30683,80.0513,54.5
+Galle / Bentota,Galle,Bentota,6.38753,80.05898,71.3
+Galle / Bope-Poddala,Galle,Bope-Poddala,6.0866,80.20939,28.8
+Galle / Elpitiya,Galle,Elpitiya,6.2858,80.16743,151.5
+Galle / Galle 4 Gravets,Galle,Galle 4 Gravets,6.05745,80.20412,22.3
+Galle / Gonapinuwala,Galle,Gonapinuwala,6.16815,80.1338,25.5
+Galle / Habaraduwa,Galle,Habaraduwa,6.0014,80.30723,49.0
+Galle / Hikkaduwa,Galle,Hikkaduwa,6.10695,80.1452,40.0
+Galle / Imaduwa,Galle,Imaduwa,6.03246,80.35743,58.7
+Galle / Karandeniya,Galle,Karandeniya,6.31139,80.1,89.1
+Galle / Nagoda,Galle,Nagoda,6.21025,80.32642,174.4
+Galle / Neluwa,Galle,Neluwa,6.35458,80.40813,153.4
+Galle / Niyagama,Galle,Niyagama,6.29231,80.25722,105.0
+Galle / Thawalama,Galle,Thawalama,6.30636,80.3466,174.7
+Galle / Welivitiya-Divitura,Galle,Welivitiya-Divitura,6.21677,80.16371,56.8
+Galle / Yakkalamulla,Galle,Yakkalamulla,6.10927,80.35827,109.3
+Gampaha / Attanagalla,Gampaha,Attanagalla,7.11334,80.12859,156.0
+Gampaha / Biyagama,Gampaha,Biyagama,6.97136,79.97534,61.4
+Gampaha / Divulapitiya,Gampaha,Divulapitiya,7.25545,80.01449,204.8
+Gampaha / Dompe,Gampaha,Dompe,6.98859,80.10969,180.5
+Gampaha / Gampaha,Gampaha,Gampaha,7.06555,79.97643,92.5
+Gampaha / Ja Ela,Gampaha,Ja Ela,7.07296,79.90203,62.9
+Gampaha / Katana,Gampaha,Katana,7.193,79.89699,121.3
+Gampaha / Kelaniya,Gampaha,Kelaniya,6.97166,79.91013,22.1
+Gampaha / Mahara,Gampaha,Mahara,7.03682,80.06132,96.4
+Gampaha / Minuwangoda,Gampaha,Minuwangoda,7.15514,79.98033,133.1
+Gampaha / Mirigama,Gampaha,Mirigama,7.23291,80.14283,190.3
+Gampaha / Negombo,Gampaha,Negombo,7.19447,79.8413,48.1
+Gampaha / Wattala,Gampaha,Wattala,7.04286,79.87093,58.0
+Hambantota / Ambalantota,Hambantota,Ambalantota,6.16373,80.96434,213.9
+Hambantota / Angunakolapelessa,Hambantota,Angunakolapelessa,6.19759,80.87655,172.8
+Hambantota / Beliatta,Hambantota,Beliatta,6.05269,80.7171,103.2
+Hambantota / Hambantota,Hambantota,Hambantota,6.22257,81.11973,345.7
+Hambantota / Katuwana,Hambantota,Katuwana,6.26107,80.73422,105.7
+Hambantota / Lunugamwehera,Hambantota,Lunugamwehera,6.30792,81.15993,286.6
+Hambantota / Okewela,Hambantota,Okewela,6.14217,80.66981,42.4
+Hambantota / Sooriyawewa,Hambantota,Sooriyawewa,6.29765,80.9968,194.8
+Hambantota / Tangalle,Hambantota,Tangalle,6.05497,80.81126,153.5
+Hambantota / Thissamaharama,Hambantota,Thissamaharama,6.3874,81.46251,796.8
+Hambantota / Walasmulla,Hambantota,Walasmulla,6.1877,80.67374,109.2
+Hambantota / Weeraketiya,Hambantota,Weeraketiya,6.17202,80.75117,115.3
+Jaffna / Delft,Jaffna,Delft,9.51535,79.69035,49.0
+Jaffna / Islands North (Kayts),Jaffna,Islands North (Kayts),9.66962,79.86935,33.0
+Jaffna / Islands South (Velanai),Jaffna,Islands South (Velanai),9.62385,79.96716,91.8
+Jaffna / Jaffna,Jaffna,Jaffna,9.67033,80.01091,11.1
+Jaffna / Karainagar,Jaffna,Karainagar,9.73541,79.87639,23.9
+Jaffna / Nallur,Jaffna,Nallur,9.66175,80.04926,33.1
+Jaffna / Thenmaradchi (Chavakachcheri),Jaffna,Thenmaradchi (Chavakachcheri),9.67136,80.18176,239.6
+Jaffna / Vadamaradchchi East,Jaffna,Vadamaradchchi East,9.6187,80.39897,191.7
+Jaffna / Vadamaradchchi South-West (Karaveddy),Jaffna,Vadamaradchchi South-West (Karaveddy),9.77272,80.19036,87.7
+Jaffna / Vadamaradchi North (Point Pedro),Jaffna,Vadamaradchi North (Point Pedro),9.80161,80.24354,39.8
+Jaffna / Valikamam East (Kopay),Jaffna,Valikamam East (Kopay),9.74189,80.11236,110.3
+Jaffna / Valikamam North (Thllippalai),Jaffna,Valikamam North (Thllippalai),9.78763,80.0495,62.6
+Jaffna / Valikamam South (Uduvil),Jaffna,Valikamam South (Uduvil),9.73748,80.01689,34.9
+Jaffna / Valikamam South West (Sandilipay),Jaffna,Valikamam South West (Sandilipay),9.74745,79.98717,48.3
+Jaffna / Valikamam West (Chankanai),Jaffna,Valikamam West (Chankanai),9.73794,79.94991,49.6
+Kalutara / Agalawatta,Kalutara,Agalawatta,6.50848,80.17137,92.8
+Kalutara / Bandaragama,Kalutara,Bandaragama,6.72288,79.98547,57.5
+Kalutara / Beruwala,Kalutara,Beruwala,6.49121,80.00793,73.9
+Kalutara / Bulathsinhala,Kalutara,Bulathsinhala,6.64572,80.18288,212.4
+Kalutara / Dodangoda,Kalutara,Dodangoda,6.55867,80.04665,110.6
+Kalutara / Horana,Kalutara,Horana,6.75446,80.04187,112.1
+Kalutara / Ingiriya,Kalutara,Ingiriya,6.76278,80.15248,95.3
+Kalutara / Kalutara,Kalutara,Kalutara,6.62102,79.96276,76.1
+Kalutara / Madurawala,Kalutara,Madurawala,6.6531,80.07513,62.6
+Kalutara / Matugama,Kalutara,Matugama,6.49541,80.10313,139.8
+Kalutara / Millaniya,Kalutara,Millaniya,6.65521,80.02284,79.9
+Kalutara / Palindanuwara,Kalutara,Palindanuwara,6.50919,80.26072,285.9
+Kalutara / Panadura,Kalutara,Panadura,6.71288,79.90931,45.7
+Kalutara / Walallawita,Kalutara,Walallawita,6.39846,80.19618,212.9
+Kandy / Akurana,Kandy,Akurana,7.3948,80.61958,30.2
+Kandy / Deltota,Kandy,Deltota,7.1793,80.71493,49.9
+Kandy / Doluwa,Kandy,Doluwa,7.16781,80.63228,94.2
+Kandy / Ganga Ihala Korale,Kandy,Ganga Ihala Korale,7.11528,80.5102,96.9
+Kandy / Gangawata Korale,Kandy,Gangawata Korale,7.27392,80.64451,60.1
+Kandy / Harispattuwa,Kandy,Harispattuwa,7.32644,80.58454,49.9
+Kandy / Hatharaliyadda,Kandy,Hatharaliyadda,7.33676,80.4638,64.5
+Kandy / Kundasale,Kandy,Kundasale,7.307,80.71893,81.8
+Kandy / Medadumbara,Kandy,Medadumbara,7.29395,80.79645,190.3
+Kandy / Minipe,Kandy,Minipe,7.34338,80.94909,251.3
+Kandy / Panvila,Kandy,Panvila,7.41124,80.75685,93.4
+Kandy / Pasbagekorale,Kandy,Pasbagekorale,7.01719,80.54554,122.5
+Kandy / Pathadumbara,Kandy,Pathadumbara,7.34655,80.65788,49.4
+Kandy / Pathahewaheta,Kandy,Pathahewaheta,7.22709,80.70591,84.5
+Kandy / Poojapitiya,Kandy,Poojapitiya,7.40301,80.55345,59.1
+Kandy / Tumpane,Kandy,Tumpane,7.36862,80.5142,51.3
+Kandy / Udapalatha,Kandy,Udapalatha,7.14456,80.6257,94.8
+Kandy / Ududumbara,Kandy,Ududumbara,7.33321,80.88203,279.8
+Kandy / Udunuwara,Kandy,Udunuwara,7.2222,80.56173,69.4
+Kandy / Yatinuwara,Kandy,Yatinuwara,7.28341,80.54107,69.7
+Kegalle / Aranayake,Kegalle,Aranayake,7.1589,80.45042,121.0
+Kegalle / Bulathkohipitiya,Kegalle,Bulathkohipitiya,7.1071,80.34737,126.2
+Kegalle / Dehiowita,Kegalle,Dehiowita,6.93734,80.26482,195.3
+Kegalle / Deraniyagala,Kegalle,Deraniyagala,6.91429,80.37529,223.7
+Kegalle / Galigamuwa,Kegalle,Galigamuwa,7.21387,80.3134,125.6
+Kegalle / Kegalle,Kegalle,Kegalle,7.20141,80.36444,107.1
+Kegalle / Mawanella,Kegalle,Mawanella,7.22523,80.49417,121.0
+Kegalle / Rambukkana,Kegalle,Rambukkana,7.32191,80.3889,128.8
+Kegalle / Ruwanwella,Kegalle,Ruwanwella,7.06704,80.22252,141.7
+Kegalle / Warakapola,Kegalle,Warakapola,7.20596,80.23519,198.5
+Kegalle / Yatiyantota,Kegalle,Yatiyantota,7.0185,80.37014,181.2
+Kilinochchi / Kandavalai,Kilinochchi,Kandavalai,9.43161,80.53101,277.9
+Kilinochchi / Karachchi,Kilinochchi,Karachchi,9.35245,80.35602,400.6
+Kilinochchi / Pachchilaipalli,Kilinochchi,Pachchilaipalli,9.59673,80.34834,178.4
+Kilinochchi / Poonakary,Kilinochchi,Poonakary,9.41118,80.19524,479.4
+Kurunegala / Alawwa,Kurunegala,Alawwa,7.32704,80.22155,131.3
+Kurunegala / Ambanpola,Kurunegala,Ambanpola,7.91159,80.22165,141.6
+Kurunegala / Bamunakotuwa,Kurunegala,Bamunakotuwa,7.54358,80.24353,111.5
+Kurunegala / Bingiriya,Kurunegala,Bingiriya,7.61054,79.95123,195.3
+Kurunegala / Ehetuwewa,Kurunegala,Ehetuwewa,7.97249,80.37616,173.1
+Kurunegala / Galgamuwa,Kurunegala,Galgamuwa,8.03076,80.28716,275.8
+Kurunegala / Ganewatta,Kurunegala,Ganewatta,7.6602,80.38502,151.6
+Kurunegala / Giribawa,Kurunegala,Giribawa,8.11046,80.18801,207.4
+Kurunegala / Ibbagamuwa,Kurunegala,Ibbagamuwa,7.61131,80.45757,219.0
+Kurunegala / Kobeigane,Kurunegala,Kobeigane,7.67708,80.11378,131.4
+Kurunegala / Kotawehera,Kurunegala,Kotawehera,7.87637,80.12003,191.3
+Kurunegala / Kuliyapitiya East,Kurunegala,Kuliyapitiya East,7.46485,80.15356,114.7
+Kurunegala / Kuliyapitiya West,Kurunegala,Kuliyapitiya West,7.47745,80.06,166.9
+Kurunegala / Kurunegala,Kurunegala,Kurunegala,7.57733,80.35406,98.5
+Kurunegala / Maho,Kurunegala,Maho,7.79997,80.28385,263.8
+Kurunegala / Mallawapitiya,Kurunegala,Mallawapitiya,7.46887,80.39398,79.9
+Kurunegala / Maspotha,Kurunegala,Maspotha,7.57969,80.31322,66.9
+Kurunegala / Mawathagama,Kurunegala,Mawathagama,7.43408,80.44258,109.3
+Kurunegala / Narammala,Kurunegala,Narammala,7.39757,80.21869,109.4
+Kurunegala / Nikaweratiya,Kurunegala,Nikaweratiya,7.77074,80.15233,152.7
+Kurunegala / Panduwasnuwara East,Kurunegala,Panduwasnuwara East,7.55903,80.13442,103.4
+Kurunegala / Panduwasnuwara West,Kurunegala,Panduwasnuwara West,7.58478,80.06845,182.5
+Kurunegala / Pannala,Kurunegala,Pannala,7.35305,80.03483,284.5
+Kurunegala / Polgahawela,Kurunegala,Polgahawela,7.37895,80.31172,97.4
+Kurunegala / Polpitigama,Kurunegala,Polpitigama,7.82154,80.42081,419.4
+Kurunegala / Rasnayakapura,Kurunegala,Rasnayakapura,7.76387,80.03308,125.7
+Kurunegala / Rideegama,Kurunegala,Rideegama,7.52427,80.52446,227.0
+Kurunegala / Udubaddawa,Kurunegala,Udubaddawa,7.48145,79.9484,120.9
+Kurunegala / Wariyapola,Kurunegala,Wariyapola,7.66056,80.23117,203.8
+Kurunegala / Weerabugedara,Kurunegala,Weerabugedara,7.4688,80.27163,92.6
+Mannar / Madhu,Mannar,Madhu,8.80852,80.15805,571.6
+Mannar / Mannar Town,Mannar,Mannar Town,9.03443,79.84308,224.8
+Mannar / Manthai West,Mannar,Manthai West,9.03827,80.12152,622.4
+Mannar / Musali,Mannar,Musali,8.66558,79.99807,468.4
+Mannar / Nanaddan,Mannar,Nanaddan,8.86542,79.97027,149.0
+Matale / Ambanganga,Matale,Ambanganga,7.56277,80.67788,55.8
+Matale / Dambulla,Matale,Dambulla,7.87444,80.71712,457.5
+Matale / Galewela,Matale,Galewela,7.76918,80.56433,198.7
+Matale / Laggala,Matale,Laggala,7.56449,80.79382,373.1
+Matale / Matale,Matale,Matale,7.54356,80.62531,71.4
+Matale / Naula,Matale,Naula,7.70092,80.69505,290.4
+Matale / Pallepola,Matale,Pallepola,7.65188,80.58978,83.6
+Matale / Rattota,Matale,Rattota,7.48449,80.6831,104.8
+Matale / Ukuwela,Matale,Ukuwela,7.43722,80.61266,80.1
+Matale / Wilgamuwa,Matale,Wilgamuwa,7.58919,80.92473,293.3
+Matale / Yatawatta,Matale,Yatawatta,7.54386,80.58132,68.0
+Matara / Akuressa,Matara,Akuressa,6.13522,80.43599,150.9
+Matara / Athuraliya,Matara,Athuraliya,6.11593,80.50805,63.4
+Matara / Devinuwara,Matara,Devinuwara,5.97264,80.63273,38.4
+Matara / Dikwella,Matara,Dikwella,5.98534,80.68187,51.3
+Matara / Hakmana,Matara,Hakmana,6.09816,80.6373,49.8
+Matara / Kaburupitiya,Matara,Kaburupitiya,6.06492,80.55653,58.2
+Matara / Kirinda Puhulwella,Matara,Kirinda Puhulwella,6.04037,80.63366,42.1
+Matara / Kotapola,Matara,Kotapola,6.3123,80.52678,180.0
+Matara / Malimbada,Matara,Malimbada,6.01569,80.50999,43.1
+Matara / Matara Four Gravets,Matara,Matara Four Gravets,5.96401,80.55482,56.9
+Matara / Mulatiyana,Matara,Mulatiyana,6.14778,80.59146,121.1
+Matara / Pasgoda,Matara,Pasgoda,6.27024,80.61529,154.9
+Matara / Pitabaddara,Matara,Pitabaddara,6.24715,80.46905,137.8
+Matara / Thihagoda,Matara,Thihagoda,6.00798,80.56876,53.1
+Matara / Weligama,Matara,Weligama,5.96922,80.40461,42.8
+Matara / Welipitiya,Matara,Welipitiya,6.01737,80.45281,69.7
+Monaragala / Badalkumbura,Monaragala,Badalkumbura,6.87286,81.20666,238.8
+Monaragala / Bibile,Monaragala,Bibile,7.21001,81.30301,469.6
+Monaragala / Buttala,Monaragala,Buttala,6.65656,81.30866,714.5
+Monaragala / Katharagama,Monaragala,Katharagama,6.49257,81.36159,612.9
+Monaragala / Madulla,Monaragala,Madulla,7.18123,81.4781,756.0
+Monaragala / Medagama,Monaragala,Medagama,7.04312,81.29382,242.1
+Monaragala / Monaragala,Monaragala,Monaragala,6.84364,81.35025,292.5
+Monaragala / Sevanagala,Monaragala,Sevanagala,6.36526,80.93784,185.4
+Monaragala / Siyambalanduwa,Monaragala,Siyambalanduwa,6.87286,81.53658,1067.3
+Monaragala / Thanamalwila,Monaragala,Thanamalwila,6.51555,80.93707,639.5
+Monaragala / Wellawaya,Monaragala,Wellawaya,6.6398,81.12175,578.7
+Mullaitivu / Manthai East,Mullaitivu,Manthai East,9.08072,80.32176,491.9
+Mullaitivu / Maritimepattu,Mullaitivu,Maritimepattu,9.22164,80.77254,620.3
+Mullaitivu / Oddusuddan,Mullaitivu,Oddusuddan,9.18828,80.5447,772.2
+Mullaitivu / Puthukkudiyiruppu,Mullaitivu,Puthukkudiyiruppu,9.3167,80.66194,330.8
+Mullaitivu / Thunukkai,Mullaitivu,Thunukkai,9.20256,80.2637,333.4
+Mullaitivu / Welioya,Mullaitivu,Welioya,8.97762,80.79635,166.3
+Nuwara Eliya / Ambagamuwa Korale,Nuwara Eliya,Ambagamuwa Korale,6.88258,80.54919,490.2
+Nuwara Eliya / Hanguranketa,Nuwara Eliya,Hanguranketa,7.13933,80.79031,227.4
+Nuwara Eliya / Kothmale,Nuwara Eliya,Kothmale,7.03409,80.66521,228.5
+Nuwara Eliya / Nuwara Eliya,Nuwara Eliya,Nuwara Eliya,6.89327,80.73906,486.0
+Nuwara Eliya / Walapane,Nuwara Eliya,Walapane,7.08836,80.87648,325.3
+Polonnaruwa / Dimbulagala,Polonnaruwa,Dimbulagala,7.80994,81.1045,591.2
+Polonnaruwa / Elahera,Polonnaruwa,Elahera,7.82855,80.8545,369.4
+Polonnaruwa / Higurakgoda,Polonnaruwa,Higurakgoda,8.14254,80.82527,712.2
+Polonnaruwa / Lankapura,Polonnaruwa,Lankapura,8.0623,81.07746,199.4
+Polonnaruwa / Medirigiriya,Polonnaruwa,Medirigiriya,8.19292,81.05554,579.0
+Polonnaruwa / Thamankaduwa,Polonnaruwa,Thamankaduwa,7.868,80.98253,471.8
+Polonnaruwa / Welikanda,Polonnaruwa,Welikanda,8.06015,81.2279,579.9
+Puttalam / Anamaduwa,Puttalam,Anamaduwa,7.89353,80.00218,251.0
+Puttalam / Arachchikattuwa,Puttalam,Arachchikattuwa,7.67519,79.85106,159.9
+Puttalam / Chilaw,Puttalam,Chilaw,7.57176,79.8306,93.7
+Puttalam / Dankotuwa,Puttalam,Dankotuwa,7.32225,79.90714,77.3
+Puttalam / Kalpitiya,Puttalam,Kalpitiya,8.15571,79.72226,164.2
+Puttalam / Karuwalagaswewa,Puttalam,Karuwalagaswewa,8.12416,80.01924,504.7
+Puttalam / Madampe,Puttalam,Madampe,7.52903,79.86337,93.8
+Puttalam / Mahakumbukkadawala,Puttalam,Mahakumbukkadawala,7.87279,79.90157,186.8
+Puttalam / Mahawewa,Puttalam,Mahawewa,7.46404,79.85788,73.8
+Puttalam / Mundel,Puttalam,Mundel,7.84663,79.8159,248.7
+Puttalam / Nattandiya,Puttalam,Nattandiya,7.39707,79.87383,78.4
+Puttalam / Nawagattegama,Puttalam,Nawagattegama,8.0081,80.08558,173.1
+Puttalam / Pallama,Puttalam,Pallama,7.70563,79.93045,122.3
+Puttalam / Puttalam,Puttalam,Puttalam,8.02247,79.87423,175.6
+Puttalam / Vanathavilluwa,Puttalam,Vanathavilluwa,8.32542,79.90462,745.0
+Puttalam / Wennappuwa,Puttalam,Wennappuwa,7.32006,79.85287,41.6
+Ratnapura / Ayagama,Ratnapura,Ayagama,6.64254,80.29148,164.4
+Ratnapura / Balangoda,Ratnapura,Balangoda,6.63902,80.72381,282.9
+Ratnapura / Eheliyagoda,Ratnapura,Eheliyagoda,6.84177,80.23944,142.0
+Ratnapura / Elapatha,Ratnapura,Elapatha,6.66198,80.3561,86.2
+Ratnapura / Embilipitiya,Ratnapura,Embilipitiya,6.35957,80.8027,391.1
+Ratnapura / Godakawela,Ratnapura,Godakawela,6.5092,80.64146,153.1
+Ratnapura / Imbulpe,Ratnapura,Imbulpe,6.71198,80.73647,256.7
+Ratnapura / Kahawattha,Ratnapura,Kahawattha,6.52263,80.54931,104.9
+Ratnapura / Kalawana,Ratnapura,Kalawana,6.47467,80.44852,384.8
+Ratnapura / Kiriella,Ratnapura,Kiriella,6.75996,80.26664,80.0
+Ratnapura / Kolonna,Ratnapura,Kolonna,6.38326,80.68687,178.9
+Ratnapura / Kuruvita,Ratnapura,Kuruvita,6.78941,80.34254,172.2
+Ratnapura / Nivithigala,Ratnapura,Nivithigala,6.55613,80.4584,154.4
+Ratnapura / Opanayake,Ratnapura,Opanayake,6.60678,80.62024,79.8
+Ratnapura / Pelmadulla,Ratnapura,Pelmadulla,6.639,80.49352,147.6
+Ratnapura / Ratnapura,Ratnapura,Ratnapura,6.74233,80.48443,329.9
+Ratnapura / Weligepola,Ratnapura,Weligepola,6.54175,80.72576,199.3
+Trincomalee / Gomarankadawala,Trincomalee,Gomarankadawala,8.75387,80.97092,310.8
+Trincomalee / Kantale,Trincomalee,Kantale,8.33912,81.0675,417.0
+Trincomalee / Kinniya,Trincomalee,Kinniya,8.44075,81.15839,153.1
+Trincomalee / Kuchchaweli,Trincomalee,Kuchchaweli,8.80732,81.0597,452.1
+Trincomalee / Morawewa,Trincomalee,Morawewa,8.63859,81.014,281.2
+Trincomalee / Muthur,Trincomalee,Muthur,8.4302,81.2921,196.1
+Trincomalee / Padavi Sri Pura,Trincomalee,Padavi Sri Pura,8.90722,80.86408,114.7
+Trincomalee / Seruvila,Trincomalee,Seruvila,8.27735,81.24573,296.3
+Trincomalee / Thambalagamuwa,Trincomalee,Thambalagamuwa,8.50954,81.03499,277.1
+Trincomalee / Town & Gravets,Trincomalee,Town & Gravets,8.58413,81.17197,131.0
+Trincomalee / Verugal,Trincomalee,Verugal,8.33185,81.36875,91.4
+Vavuniya / Vavuniya,Vavuniya,Vavuniya,8.8233,80.40516,624.0
+Vavuniya / Vavuniya North,Vavuniya,Vavuniya North,8.99713,80.55721,695.0
+Vavuniya / Vavuniya South,Vavuniya,Vavuniya South,8.76475,80.57343,218.7
+Vavuniya / Vengalacheddikulam,Vavuniya,Vengalacheddikulam,8.68639,80.29687,419.8
