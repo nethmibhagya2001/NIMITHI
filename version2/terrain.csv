@@ -1,0 +1,331 @@
+division_id,height_mean,height_range,slope_mean,steep_share
+Ampara / Addalaichenai,12.3,26.0,1.09,0.0008
+Ampara / Akkaraipattu,13.3,22.0,0.9,0.0002
+Ampara / Alayadivembu,8.3,19.0,1.03,0.0028
+Ampara / Ampara,64.0,114.0,2.68,0.0323
+Ampara / Damana,75.6,109.0,3.54,0.0466
+Ampara / Dehiattakandiya,100.1,83.0,2.24,0.0129
+Ampara / Irakkamam,26.9,32.0,1.48,0.0013
+Ampara / Kalmunai,5.7,11.1,1.11,0.0022
+Ampara / Karaitivu,5.6,10.0,0.99,0.0
+Ampara / Lahugala,38.2,66.0,1.79,0.0023
+Ampara / Mahaoya,92.6,187.0,4.34,0.0697
+Ampara / Navithanveli,10.3,24.0,1.0,0.0001
+Ampara / Nintavur,6.2,7.0,0.85,0.0
+Ampara / Padiyathalawa,145.2,266.0,5.77,0.1135
+Ampara / Pottuvil,26.0,65.0,1.65,0.0035
+Ampara / Sainthamaruthu,5.7,9.0,0.77,0.0
+Ampara / Sammanthurai,14.2,20.0,0.92,0.0
+Ampara / Tirukkovil,23.2,62.0,1.88,0.0152
+Ampara / Uhana,88.8,294.0,5.16,0.117
+Anuradhapura / Galenbidunuwewa,133.2,47.0,1.61,0.0081
+Anuradhapura / Galnewa,125.6,53.0,1.33,0.0002
+Anuradhapura / Horowpathana,94.9,105.0,2.49,0.0108
+Anuradhapura / Ipalogama,129.4,51.0,1.6,0.0069
+Anuradhapura / Kahatagasdigiliya,114.5,51.0,1.49,0.0044
+Anuradhapura / Kebithigollewa,93.5,93.0,1.91,0.0019
+Anuradhapura / Kekirawa,161.6,86.0,2.75,0.0436
+Anuradhapura / Mahawilachchiya,65.3,38.0,1.19,0.0
+Anuradhapura / Medawachchiya,101.2,68.0,1.38,0.001
+Anuradhapura / Mihinthale,112.7,36.0,1.5,0.0089
+Anuradhapura / Nachchaduwa,104.7,33.0,1.15,0.0001
+Anuradhapura / Nochchiyagama,75.8,58.0,1.38,0.0002
+Anuradhapura / Nuwaragam Palatha Central,82.1,40.0,1.12,0.0
+Anuradhapura / Nuwaragam Palatha East,99.2,27.0,1.03,0.0
+Anuradhapura / Padaviya,48.7,43.0,1.44,0.0007
+Anuradhapura / Palagala,169.2,102.8,2.62,0.0237
+Anuradhapura / Palugaswewa,172.3,66.0,1.82,0.0047
+Anuradhapura / Rajanganaya,59.5,39.0,1.39,0.0033
+Anuradhapura / Rambewa,101.7,55.0,1.15,0.0004
+Anuradhapura / Thalawa,108.8,41.0,1.29,0.0
+Anuradhapura / Thambuththegama,92.1,35.0,1.32,0.0002
+Anuradhapura / Thirappane,129.2,43.0,1.69,0.0132
+Badulla / Badulla,928.3,610.0,14.68,0.4505
+Badulla / Bandarawela,1268.4,583.0,14.92,0.4228
+Badulla / Ella,1007.5,889.0,18.17,0.6207
+Badulla / Haldummulla,568.6,1264.0,13.77,0.4017
+Badulla / Hali-Ela,1019.1,636.0,15.87,0.4996
+Badulla / Haputale,1365.2,673.0,15.23,0.4472
+Badulla / Kandeketiya,401.6,770.0,14.6,0.4684
+Badulla / Lunugala,832.0,948.2,17.5,0.5542
+Badulla / Mahiyanganaya,125.0,110.0,3.39,0.0388
+Badulla / Meegahakiula,551.2,1126.0,16.08,0.511
+Badulla / Passara,917.8,867.0,19.62,0.6723
+Badulla / Rideemaliyadda,220.7,358.0,6.68,0.1525
+Badulla / Soranathota,750.1,813.0,19.1,0.6589
+Badulla / Uvaparanagama,1078.2,796.9,15.06,0.4366
+Badulla / Welimada,1399.4,828.0,13.73,0.3748
+Batticaloa / Eravur Pattu,36.6,89.0,2.15,0.0217
+Batticaloa / Eravur Town,7.1,12.0,0.75,0.0
+Batticaloa / Kattankudy,6.0,10.0,0.63,0.0
+Batticaloa / Koralai Pattu,8.1,9.9,1.01,0.0014
+Batticaloa / Koralai Pattu Central,10.8,15.0,1.05,0.0
+Batticaloa / Koralai Pattu North,15.9,35.0,1.08,0.0011
+Batticaloa / Koralai Pattu South,37.3,70.0,1.56,0.0048
+Batticaloa / Koralai Pattu West,8.7,13.0,0.96,0.0
+Batticaloa / Manmunai North,5.0,11.1,0.95,0.0014
+Batticaloa / Manmunai Pattu,5.8,11.0,1.04,0.0052
+Batticaloa / Manmunai South & Eruvil Pattu,5.9,12.1,1.84,0.0196
+Batticaloa / Manmunai South West,28.2,73.5,1.55,0.0066
+Batticaloa / Manmunai West,23.1,59.0,1.28,0.0036
+Batticaloa / Porativu Pattu,14.9,28.6,1.24,0.0029
+Colombo / Colombo,9.0,20.0,1.55,0.0
+Colombo / Dehiwala,15.4,19.8,1.97,0.0
+Colombo / Homagama,23.6,32.0,3.14,0.0008
+Colombo / Kaduwela,18.5,29.0,3.0,0.0096
+Colombo / Kesbewa,16.0,27.5,2.63,0.0009
+Colombo / Kolonnawa,10.7,20.0,1.99,0.0
+Colombo / Maharagama,21.4,31.0,2.88,0.0
+Colombo / Moratuwa,10.3,19.0,1.59,0.0006
+Colombo / Padukka,75.2,225.2,7.23,0.1172
+Colombo / Ratmalana,10.0,12.3,1.23,0.0013
+Colombo / Seethawaka,67.1,170.0,7.39,0.1236
+Colombo / Sri Jayawardanapura Kotte,11.8,21.0,2.15,0.0
+Colombo / Thimbirigasyaya,12.0,12.0,1.46,0.0
+Galle / Akmeemana,46.7,121.0,5.97,0.0523
+Galle / Ambalangoda,15.2,28.0,2.64,0.0013
+Galle / Baddegama,28.6,70.0,5.39,0.0554
+Galle / Balapitiya,12.2,22.7,2.52,0.0019
+Galle / Bentota,10.2,23.0,2.68,0.004
+Galle / Bope-Poddala,18.2,40.0,3.74,0.0085
+Galle / Elpitiya,45.3,116.0,7.76,0.1476
+Galle / Galle 4 Gravets,14.1,26.0,2.81,0.0057
+Galle / Gonapinuwala,15.0,25.8,2.82,0.0
+Galle / Habaraduwa,15.1,34.0,3.51,0.0184
+Galle / Hikkaduwa,14.9,24.0,3.16,0.0069
+Galle / Imaduwa,36.9,100.0,6.59,0.0836
+Galle / Karandeniya,17.3,29.0,3.08,0.0065
+Galle / Nagoda,79.4,192.0,9.24,0.1946
+Galle / Neluwa,254.0,506.4,13.73,0.392
+Galle / Niyagama,76.4,209.0,9.02,0.2107
+Galle / Thawalama,141.3,270.0,12.11,0.3239
+Galle / Welivitiya-Divitura,26.4,65.0,6.0,0.0849
+Galle / Yakkalamulla,75.7,164.0,9.23,0.1933
+Gampaha / Attanagalla,54.2,136.0,4.62,0.0501
+Gampaha / Biyagama,21.4,31.0,3.02,0.0021
+Gampaha / Divulapitiya,39.0,51.0,3.0,0.0105
+Gampaha / Dompe,36.4,67.0,4.49,0.0257
+Gampaha / Gampaha,24.7,34.0,2.66,0.0
+Gampaha / Ja Ela,16.1,32.0,2.26,0.0
+Gampaha / Katana,13.2,23.0,1.56,0.0
+Gampaha / Kelaniya,10.1,14.0,1.69,0.0
+Gampaha / Mahara,34.5,40.0,3.56,0.0086
+Gampaha / Minuwangoda,27.2,34.0,2.58,0.0
+Gampaha / Mirigama,68.9,118.0,5.69,0.0715
+Gampaha / Negombo,6.1,15.0,0.89,0.0016
+Gampaha / Wattala,8.0,17.0,1.29,0.0
+Hambantota / Ambalantota,20.6,39.0,1.67,0.0002
+Hambantota / Angunakolapelessa,54.1,91.0,2.36,0.0069
+Hambantota / Beliatta,54.9,103.8,4.58,0.019
+Hambantota / Hambantota,25.8,60.0,1.58,0.0027
+Hambantota / Katuwana,170.5,267.0,7.29,0.1286
+Hambantota / Lunugamwehera,58.2,69.0,1.55,0.0031
+Hambantota / Okewela,80.9,123.0,6.48,0.0514
+Hambantota / Sooriyawewa,56.5,60.0,1.64,0.0003
+Hambantota / Tangalle,19.4,38.6,2.27,0.0024
+Hambantota / Thissamaharama,30.8,63.0,1.73,0.0093
+Hambantota / Walasmulla,136.9,324.6,6.88,0.1149
+Hambantota / Weeraketiya,73.1,98.0,3.56,0.0134
+Jaffna / Delft,4.1,8.0,0.74,0.0
+Jaffna / Islands North (Kayts),5.1,8.0,0.97,0.0007
+Jaffna / Islands South (Velanai),4.8,9.0,0.98,0.0001
+Jaffna / Jaffna,8.3,9.0,0.95,0.0
+Jaffna / Karainagar,7.8,11.6,1.46,0.0041
+Jaffna / Nallur,8.9,12.0,0.94,0.0
+Jaffna / Thenmaradchi (Chavakachcheri),6.8,11.9,1.03,0.0005
+Jaffna / Vadamaradchchi East,5.3,11.0,0.81,0.0
+Jaffna / Vadamaradchchi South-West (Karaveddy),5.6,14.0,0.95,0.0015
+Jaffna / Vadamaradchi North (Point Pedro),8.8,14.0,1.34,0.0059
+Jaffna / Valikamam East (Kopay),6.1,11.0,0.83,0.0005
+Jaffna / Valikamam North (Thllippalai),11.6,12.0,0.97,0.0
+Jaffna / Valikamam South (Uduvil),10.2,9.0,0.98,0.0
+Jaffna / Valikamam South West (Sandilipay),8.6,12.0,1.15,0.0026
+Jaffna / Valikamam West (Chankanai),6.9,10.0,1.03,0.001
+Kalutara / Agalawatta,79.0,178.0,9.9,0.2301
+Kalutara / Bandaragama,13.7,28.0,2.73,0.0
+Kalutara / Beruwala,14.5,25.5,2.96,0.0004
+Kalutara / Bulathsinhala,68.5,197.0,9.65,0.236
+Kalutara / Dodangoda,43.1,135.0,6.86,0.1118
+Kalutara / Horana,31.4,48.0,4.25,0.0208
+Kalutara / Ingiriya,67.3,190.0,8.03,0.1615
+Kalutara / Kalutara,12.0,25.0,2.69,0.0027
+Kalutara / Madurawala,32.1,98.0,5.74,0.0787
+Kalutara / Matugama,39.7,129.0,6.84,0.1189
+Kalutara / Millaniya,18.8,51.0,4.28,0.0213
+Kalutara / Palindanuwara,146.1,319.0,11.66,0.3087
+Kalutara / Panadura,11.9,23.0,2.32,0.0038
+Kalutara / Walallawita,79.8,209.0,10.05,0.2518
+Kandy / Akurana,579.6,209.0,11.58,0.2786
+Kandy / Deltota,959.9,566.2,14.55,0.393
+Kandy / Doluwa,886.9,923.0,14.39,0.4238
+Kandy / Ganga Ihala Korale,789.5,638.0,15.76,0.4979
+Kandy / Gangawata Korale,588.4,425.0,11.94,0.3306
+Kandy / Harispattuwa,537.6,171.0,8.66,0.1319
+Kandy / Hatharaliyadda,314.4,452.1,13.95,0.401
+Kandy / Kundasale,529.1,308.0,8.11,0.1476
+Kandy / Medadumbara,785.3,979.7,16.68,0.5673
+Kandy / Minipe,272.6,702.0,11.08,0.3153
+Kandy / Panvila,1091.2,937.0,16.79,0.5289
+Kandy / Pasbagekorale,938.6,868.5,13.58,0.3653
+Kandy / Pathadumbara,542.4,385.3,9.64,0.1974
+Kandy / Pathahewaheta,686.4,603.0,14.41,0.4105
+Kandy / Poojapitiya,558.3,327.0,11.86,0.2953
+Kandy / Tumpane,357.4,352.0,12.0,0.3106
+Kandy / Udapalatha,838.3,775.0,13.04,0.346
+Kandy / Ududumbara,739.4,1060.0,18.96,0.604
+Kandy / Udunuwara,547.8,157.0,10.04,0.2112
+Kandy / Yatinuwara,562.8,183.0,10.0,0.2104
+Kegalle / Aranayake,429.5,707.0,14.77,0.4374
+Kegalle / Bulathkohipitiya,357.1,897.0,16.48,0.5272
+Kegalle / Dehiowita,142.0,267.0,13.1,0.3734
+Kegalle / Deraniyagala,492.7,1273.0,17.16,0.5575
+Kegalle / Galigamuwa,169.3,235.0,10.75,0.2431
+Kegalle / Kegalle,240.8,232.0,11.35,0.2652
+Kegalle / Mawanella,295.5,394.0,11.62,0.2843
+Kegalle / Rambukkana,156.1,194.0,9.57,0.2041
+Kegalle / Ruwanwella,123.4,217.0,11.25,0.2823
+Kegalle / Warakapola,137.5,183.0,11.04,0.2668
+Kegalle / Yatiyantota,348.8,890.0,16.41,0.5191
+Kilinochchi / Kandavalai,9.2,20.0,0.66,0.0
+Kilinochchi / Karachchi,21.1,39.0,0.92,0.0004
+Kilinochchi / Pachchilaipalli,7.3,12.3,0.87,0.0
+Kilinochchi / Poonakary,9.4,16.0,0.9,0.0005
+Kurunegala / Alawwa,95.1,153.0,7.15,0.1263
+Kurunegala / Ambanpola,87.4,39.0,1.45,0.0
+Kurunegala / Bamunakotuwa,92.4,56.0,2.93,0.0214
+Kurunegala / Bingiriya,33.8,30.0,1.64,0.0
+Kurunegala / Ehetuwewa,119.1,52.0,2.54,0.0347
+Kurunegala / Galgamuwa,90.8,45.0,1.47,0.0007
+Kurunegala / Ganewatta,112.1,113.0,3.27,0.0454
+Kurunegala / Giribawa,79.0,60.0,1.8,0.0153
+Kurunegala / Ibbagamuwa,162.9,151.0,5.37,0.0941
+Kurunegala / Kobeigane,53.0,43.0,1.59,0.0
+Kurunegala / Kotawehera,77.0,41.0,1.61,0.0022
+Kurunegala / Kuliyapitiya East,74.8,41.0,2.61,0.0076
+Kurunegala / Kuliyapitiya West,46.4,43.0,2.14,0.001
+Kurunegala / Kurunegala,129.3,111.1,4.47,0.0725
+Kurunegala / Maho,97.9,61.0,1.8,0.0031
+Kurunegala / Mallawapitiya,181.4,258.0,7.15,0.1529
+Kurunegala / Maspotha,115.7,112.0,4.53,0.0751
+Kurunegala / Mawathagama,205.8,279.0,8.25,0.1822
+Kurunegala / Narammala,75.8,67.0,4.04,0.0322
+Kurunegala / Nikaweratiya,60.9,43.0,1.73,0.0019
+Kurunegala / Panduwasnuwara East,63.9,51.0,2.93,0.0285
+Kurunegala / Panduwasnuwara West,48.4,40.0,1.77,0.0
+Kurunegala / Pannala,45.5,62.0,2.74,0.0056
+Kurunegala / Polgahawela,122.4,153.0,5.75,0.0814
+Kurunegala / Polpitigama,152.9,152.6,3.85,0.0563
+Kurunegala / Rasnayakapura,50.3,41.0,1.55,0.0
+Kurunegala / Rideegama,266.1,451.0,10.98,0.3073
+Kurunegala / Udubaddawa,30.6,30.0,1.9,0.0
+Kurunegala / Wariyapola,81.4,42.0,2.06,0.0064
+Kurunegala / Weerabugedara,103.9,50.0,3.26,0.019
+Mannar / Madhu,55.6,58.0,1.14,0.0
+Mannar / Mannar Town,8.5,12.0,0.75,0.0007
+Mannar / Manthai West,19.4,38.0,0.81,0.0
+Mannar / Musali,36.0,56.0,0.96,0.0
+Mannar / Nanaddan,11.2,18.0,0.71,0.0
+Matale / Ambanganga,583.9,763.4,15.35,0.4887
+Matale / Dambulla,229.9,247.0,5.42,0.1204
+Matale / Galewela,240.9,241.0,5.05,0.0873
+Matale / Laggala,504.8,1112.0,14.26,0.4273
+Matale / Matale,410.3,402.0,10.6,0.2322
+Matale / Naula,317.3,422.0,11.44,0.321
+Matale / Pallepola,412.0,263.9,9.3,0.186
+Matale / Rattota,691.3,875.0,15.14,0.4707
+Matale / Ukuwela,622.6,850.0,14.07,0.4236
+Matale / Wilgamuwa,120.5,206.0,4.62,0.0908
+Matale / Yatawatta,522.9,509.1,13.63,0.3912
+Matara / Akuressa,97.8,223.0,10.48,0.2552
+Matara / Athuraliya,49.8,123.0,7.39,0.105
+Matara / Devinuwara,42.7,86.0,5.12,0.0141
+Matara / Dikwella,55.3,137.0,5.3,0.0144
+Matara / Hakmana,91.8,126.0,6.82,0.0635
+Matara / Kaburupitiya,34.1,74.0,5.41,0.0317
+Matara / Kirinda Puhulwella,77.4,137.0,7.08,0.0668
+Matara / Kotapola,421.9,781.0,13.06,0.3785
+Matara / Malimbada,23.3,58.0,5.22,0.0343
+Matara / Matara Four Gravets,26.6,69.0,3.62,0.0055
+Matara / Mulatiyana,122.9,312.0,9.2,0.1704
+Matara / Pasgoda,340.9,430.1,11.79,0.3056
+Matara / Pitabaddara,146.5,258.0,11.0,0.2765
+Matara / Thihagoda,18.5,57.0,3.9,0.0114
+Matara / Weligama,16.0,26.0,3.11,0.0008
+Matara / Welipitiya,34.9,111.5,5.93,0.0836
+Monaragala / Badalkumbura,416.1,640.0,11.01,0.2851
+Monaragala / Bibile,287.5,470.0,8.28,0.1952
+Monaragala / Buttala,134.8,121.0,2.8,0.0388
+Monaragala / Katharagama,69.5,67.0,1.83,0.0143
+Monaragala / Madulla,183.3,362.0,7.67,0.1928
+Monaragala / Medagama,292.5,287.0,8.35,0.179
+Monaragala / Monaragala,225.0,441.0,7.69,0.1846
+Monaragala / Sevanagala,70.1,50.0,1.66,0.0
+Monaragala / Siyambalanduwa,109.8,192.0,4.17,0.0682
+Monaragala / Thanamalwila,113.2,108.0,2.24,0.0232
+Monaragala / Wellawaya,177.2,329.0,4.38,0.095
+Mullaitivu / Manthai East,51.6,43.5,1.14,0.0004
+Mullaitivu / Maritimepattu,24.1,57.1,1.38,0.0018
+Mullaitivu / Oddusuddan,52.2,43.0,1.3,0.0
+Mullaitivu / Puthukkudiyiruppu,34.5,56.0,1.36,0.0
+Mullaitivu / Thunukkai,38.8,27.0,1.0,0.0
+Mullaitivu / Welioya,27.7,49.0,1.1,0.0001
+Nuwara Eliya / Ambagamuwa Korale,1219.5,1459.7,14.81,0.4251
+Nuwara Eliya / Hanguranketa,1110.4,1552.0,17.46,0.5499
+Nuwara Eliya / Kothmale,1223.6,1174.0,15.59,0.4345
+Nuwara Eliya / Nuwara Eliya,1696.9,881.0,12.89,0.3343
+Nuwara Eliya / Walapane,935.0,1507.0,17.54,0.5847
+Polonnaruwa / Dimbulagala,70.1,71.0,2.13,0.0194
+Polonnaruwa / Elahera,145.1,170.0,4.48,0.0776
+Polonnaruwa / Higurakgoda,121.0,133.0,3.22,0.0296
+Polonnaruwa / Lankapura,35.7,24.0,1.16,0.0002
+Polonnaruwa / Medirigiriya,49.4,61.0,1.39,0.001
+Polonnaruwa / Thamankaduwa,69.1,79.0,2.05,0.0186
+Polonnaruwa / Welikanda,36.7,34.0,1.2,0.0004
+Puttalam / Anamaduwa,54.1,46.0,1.48,0.001
+Puttalam / Arachchikattuwa,14.9,27.0,1.32,0.001
+Puttalam / Chilaw,11.9,23.0,1.24,0.0008
+Puttalam / Dankotuwa,23.8,33.0,2.4,0.0
+Puttalam / Kalpitiya,6.6,11.1,1.16,0.0047
+Puttalam / Karuwalagaswewa,48.3,61.0,1.41,0.0001
+Puttalam / Madampe,20.8,35.0,1.5,0.0
+Puttalam / Mahakumbukkadawala,39.0,53.0,1.37,0.0
+Puttalam / Mahawewa,14.9,25.0,1.49,0.0
+Puttalam / Mundel,10.3,24.0,1.15,0.0024
+Puttalam / Nattandiya,17.9,27.0,1.69,0.0
+Puttalam / Nawagattegama,60.5,36.0,1.41,0.0034
+Puttalam / Pallama,35.4,35.0,1.47,0.0
+Puttalam / Puttalam,23.6,58.0,1.41,0.0028
+Puttalam / Vanathavilluwa,33.1,66.0,1.32,0.0002
+Puttalam / Wennappuwa,14.5,18.0,1.66,0.0
+Ratnapura / Ayagama,232.9,470.0,15.39,0.4685
+Ratnapura / Balangoda,490.8,844.0,11.19,0.2975
+Ratnapura / Eheliyagoda,135.7,256.8,11.34,0.2885
+Ratnapura / Elapatha,114.9,398.0,11.16,0.2875
+Ratnapura / Embilipitiya,120.0,252.0,4.96,0.0992
+Ratnapura / Godakawela,371.7,694.0,11.57,0.2731
+Ratnapura / Imbulpe,865.5,1235.0,15.57,0.4365
+Ratnapura / Kahawattha,398.7,751.0,13.12,0.3383
+Ratnapura / Kalawana,532.1,819.0,14.22,0.4232
+Ratnapura / Kiriella,80.2,239.0,9.64,0.2285
+Ratnapura / Kolonna,555.4,854.0,14.64,0.4512
+Ratnapura / Kuruvita,187.5,612.0,10.84,0.2651
+Ratnapura / Nivithigala,260.9,627.0,13.35,0.3624
+Ratnapura / Opanayake,414.0,997.9,14.77,0.3905
+Ratnapura / Pelmadulla,238.9,583.0,12.4,0.3121
+Ratnapura / Ratnapura,528.6,1418.0,14.86,0.4127
+Ratnapura / Weligepola,240.2,372.0,8.92,0.2233
+Trincomalee / Gomarankadawala,40.7,51.0,1.79,0.0022
+Trincomalee / Kantale,44.7,97.0,1.93,0.0128
+Trincomalee / Kinniya,10.6,21.0,1.21,0.0006
+Trincomalee / Kuchchaweli,13.0,29.0,1.3,0.0021
+Trincomalee / Morawewa,55.5,74.0,2.48,0.0055
+Trincomalee / Muthur,10.1,15.0,1.34,0.0024
+Trincomalee / Padavi Sri Pura,23.1,24.0,1.22,0.0
+Trincomalee / Seruvila,18.6,18.0,1.04,0.0
+Trincomalee / Thambalagamuwa,65.3,127.0,3.99,0.0463
+Trincomalee / Town & Gravets,24.1,55.0,3.24,0.0199
+Trincomalee / Verugal,9.0,16.0,0.96,0.0
+Vavuniya / Vavuniya,88.9,46.0,1.22,0.0
+Vavuniya / Vavuniya North,75.0,52.0,1.39,0.0
+Vavuniya / Vavuniya South,99.6,69.0,1.34,0.0016
+Vavuniya / Vengalacheddikulam,61.4,44.0,1.15,0.0002

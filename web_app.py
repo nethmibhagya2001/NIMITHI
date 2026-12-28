@@ -144,8 +144,12 @@ def results():
     f = MODELS / "report.json"
     if not f.exists():
         raise Problem("No test results found. Run: python train_divisions.py")
-    r = json.loads(f.read_text())
-    return jsonify({h: {"rows": r[h]["positive_rows"], **r[h]["with_forecast"]} for h in D.HAZARDS})
+    r = json.loads(f.read_text()); out = {h: {"rows": r[h]["positive_rows"], **r[h]["with_forecast"]} for h in D.HAZARDS}
+    years = Path("version2/results/year_test.json")           # written by version2/year_test.py
+    if years.exists():
+        y = json.loads(years.read_text())
+        out["years"] = {h: {t: {"model": y[h][f"{t}_with_forecast"]["model"]["top5"], "rule": y[h][f"{t}_with_forecast"]["rule"]["top5"]} for t in ("later", "blocks")} for h in D.HAZARDS}
+    return jsonify(out)
 
 
 @app.errorhandler(Problem)

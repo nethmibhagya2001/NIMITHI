@@ -26,6 +26,13 @@ Works on 330 divisional secretariat areas instead of 25 districts. Everything it
     python predict_divisions.py          today's risk, as CSV and GeoJSON
     python predict_divisions.py --date 2017-05-23      replay a past day
 
+### Tests and results
+
+    python check_data.py                 checks the disaster and weather data, a few seconds
+    python experiments.py                all experiments and plots, about 20 minutes (or one part: flood, landslide, inputs, importance, splits, methods, alerts)
+    Nimithi_Results.ipynb                all results in one notebook
+    version2/                            stricter tests on years the model never saw
+
 ### Web app
 
     python -m pip install flask          once

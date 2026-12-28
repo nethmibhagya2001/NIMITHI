@@ -1,0 +1,15 @@
+{
+ "disasters used": 5835,
+ "floods": 4793,
+ "landslides": 1042,
+ "left out, date or place unclear": 492,
+ "exact duplicates": 0,
+ "disasters that overlap an earlier one in the same division": 0,
+ "end date before start date": 0,
+ "dates outside 2003 to August 2026": 0,
+ "unknown divisions": 0,
+ "divisions with no flood recorded": 0,
+ "weather: rows missing for a point and day": 0,
+ "weather: empty values": 0,
+ "weather: negative rain": 0
+}

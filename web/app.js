@@ -18,7 +18,7 @@ function el(tag, cls, ...kids) {
   e.append(...kids.filter(k => k !== null && k !== undefined)); return e;
 }
 const chip = level => el("span", "chip " + (COLOUR[level] ? level.split(" ")[0] : ""));
-const percent = c => c === null ? "–" : c < 0.001 ? "under 0.1%" : (c * 100).toFixed(1) + "%";
+const percent = c => c === null ? "–" : c < 0.001 ? "under 0.1%" : hazard === "landslide" && c > 0.02 ? "over 2%" : (c * 100).toFixed(1) + "%";   // tests: landslide chances above 2% cannot be trusted
 const nice = d => new Date(d + "T00:00").toLocaleDateString("en-GB", { day: "numeric", month: "long", year: "numeric" });
 
 async function get(url) {
@@ -78,6 +78,7 @@ function drawSummary() {
     if (unknown) box.append(el("p", "note", `${unknown} alerts cannot be checked, because a ${w} was already happening or the record is unclear.`));
     if (data.part) box.append(el("p", "note", PART[data.part]));
   }
+  if (hazard === "landslide") box.append(el("p", "note", "Landslide alerts are experimental: in our tests only about 1 to 3 in 100 were right. Use them only to compare areas."));
   if (data.note) box.append(el("p", "error", data.note));
 }
 
@@ -123,7 +124,7 @@ function drawDetail() {
   box.replaceChildren(back, el("h2", "", d.name), el("p", "note", `${d.district} District${other ? " · " + other : ""}`),
     el("p", "big", chip(r.level), LEVEL[r.level]));
   if (r.chance !== null) box.append(el("p", "", `Chance of a ${WORD[hazard].one} starting in the next 3 days: ${percent(r.chance)}. ` +
-    (times >= 1.5 ? `That is about ${Math.round(times)} times the average day.` : times <= 0.67 ? "That is below the average day." : "That is close to the average day.")));
+    (hazard === "landslide" && r.chance > 0.02 ? "Our tests showed that higher landslide chances cannot be told apart." : times >= 1.5 ? `That is about ${Math.round(times)} times the average day.` : times <= 0.67 ? "That is below the average day." : "That is close to the average day.")));
   if (!data.live && r.happened !== null) box.append(el("p", "", `What happened: ${r.happened ? `a ${WORD[hazard].one} started here` : `no new ${WORD[hazard].one} was recorded here`} in the next 3 days.`));
   box.append(el("h3", "", "Daily rain"), rainChart(d.rain), dl);
 }
@@ -167,6 +168,10 @@ async function drawResults() {
     el("h2", "", "Does it find more than a simple rain rule?"),
     el("p", "", `Both methods mark the riskiest 5% of cases in the test months. The flood model finds ${p0(f.model.caught_in_top_5pct)} of flood days there; a rain limit finds ${p0(f.simple_rule.caught_in_top_5pct)}.`),
     table(["Disaster days found", "Nimithi", "Rain rule"], [["Floods", p0(f.model.caught_in_top_5pct), p0(f.simple_rule.caught_in_top_5pct)], ["Landslides", p0(l.model.caught_in_top_5pct), p0(l.simple_rule.caught_in_top_5pct)]]),
+    ...(r.years ? [el("h2", "", "Does it work on years it never saw?"),
+      el("p", "", "The same model was trained again without the years it is tested on. The flood model stays ahead of the rain rule. The landslide model is weaker, so its alerts are experimental."),
+      table(["Disaster days found in the riskiest 5%", "Nimithi", "Rain rule"], [["Floods, tested on 2023–2026", "flood", "later"], ["Floods, each block of years in turn", "flood", "blocks"], ["Landslides, tested on 2023–2026", "landslide", "later"], ["Landslides, each block of years in turn", "landslide", "blocks"]]
+        .map(([n, h, t]) => [n, p0(r.years[h][t].model), p0(r.years[h][t].rule)]))] : []),
     el("h2", "", "How often are the alerts right?"),
     el("p", "", "Higher levels are right more often but catch fewer disasters. Most alerts are still false alarms."),
     table(["Level", "Alerts in test months", "Were right", "Disaster days caught"], [...lv(f, "Flood"), ...lv(l, "Landslide")]),
