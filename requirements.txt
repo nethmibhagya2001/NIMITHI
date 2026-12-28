@@ -4,5 +4,6 @@ scikit-learn>=1.7
 joblib
 openpyxl
 requests
+flask
 pdfplumber
 matplotlib

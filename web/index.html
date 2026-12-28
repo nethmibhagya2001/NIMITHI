@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nimithi: flood and landslide early signs</title>
+<link rel="stylesheet" href="/web/vendor/leaflet.css">
+<link rel="stylesheet" href="/web/style.css">
+</head>
+<body>
+<header>
+  <h1>Nimithi <span lang="si">නිමිති</span></h1>
+  <nav aria-label="Pages">
+    <button id="tab-map" aria-pressed="true">Risk map</button>
+    <button id="tab-results" aria-pressed="false">Model results</button>
+  </nav>
+  <p class="warn">Student project, not an official warning. In danger, follow the DMC: call 117.</p>
+</header>
+
+<main id="page-map">
+  <div id="map" role="application" aria-label="Map of 330 divisions coloured by alert level"></div>
+  <aside aria-label="Risk details">
+    <div class="controls">
+      <div class="switch" role="group" aria-label="Hazard">
+        <button data-hazard="flood" aria-pressed="true">Floods</button>
+        <button data-hazard="landslide" aria-pressed="false">Landslides</button>
+      </div>
+      <div class="day">
+        <button id="today">Today</button>
+        <label>or a past day <input type="date" id="date"></label>
+      </div>
+      <label class="examples">Example days
+        <select id="examples">
+          <option value="">Choose one</option>
+          <option value="2017-05-23">23 May 2017: a good day for the model</option>
+          <option value="2015-09-26">26 Sep 2015: another good day</option>
+          <option value="2025-01-16">16 Jan 2025: a mixed day</option>
+          <option value="2008-10-18">18 Oct 2008: many false alarms</option>
+        </select>
+      </label>
+    </div>
+    <section id="summary" aria-live="polite"></section>
+    <section id="detail" hidden></section>
+    <section id="list"></section>
+  </aside>
+</main>
+
+<main id="page-results" hidden></main>
+<script src="/web/vendor/leaflet.js"></script>
+<script src="/web/app.js"></script>
+</body>
+</html>

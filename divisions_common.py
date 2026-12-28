@@ -13,6 +13,9 @@ START, END = "2003-01-01", "2026-08-04"        # later DMC reports rarely name t
 #   time           oldest years train, newest years test: closest to real forecasting
 SPLIT = "random_months"
 SPLIT_SEED = 42
+# Share of safe days used for training. 1.0 = all of them (about 1.8 million rows for floods).
+# On a PC with little memory use 0.1: each safe day then counts 10 times, and scores are almost the same.
+SAFE_SHARE = 1.0
 TRAIN_END, TUNE_END = "2020-12-31", "2022-12-31"      # only for "time"
 SPLIT_TEXT = {"random_months": "Months were picked at random from 2003-2026: about 70% to train, 15% to tune, 15% to test.",
               "random_rows": "Single division-days were picked at random: 70% train, 15% tune, 15% test. These scores are too high, because days from the same flood appear in training and test.",
@@ -23,6 +26,10 @@ GAPS = [("2016-06-01", "2016-10-31"), ("2021-06-05", "2021-08-10"), ("2022-10-30
         ("2023-09-27", "2023-11-16"), ("2025-11-24", "2026-03-06")]   # records missing or vague
 LANDSLIDE_DISTRICTS = ["Badulla", "Colombo", "Galle", "Gampaha", "Hambantota", "Kalutara", "Kandy", "Kegalle",
                        "Kurunegala", "Matale", "Matara", "Monaragala", "Nuwara Eliya", "Ratnapura"]
+# Alert levels: the share of division-days allowed to reach each level. Smaller = fewer false
+# alarms, but more disasters missed. 0.01 means about 3 divisions out of 330 on an average day.
+ALERT_SHARE = {"yellow": 0.05, "amber": 0.01, "red": 0.002}
+NO_RED = ["landslide"]      # its red alerts were right less often than amber, so red is switched off
 VARS = ["precipitation_sum", "precipitation_hours", "temperature_2m_max", "temperature_2m_min", "wind_gusts_10m_max"]
 FORECAST = ["fc_rain_next_1d", "fc_rain_next_3d", "fc_rain_max_1d"]
 PAST = ["rain_1d", "rain_3d", "rain_7d", "rain_14d", "rain_30d", "rain_max_7d", "wetness_index", "rain_hours",

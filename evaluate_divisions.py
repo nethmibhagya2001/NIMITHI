@@ -12,7 +12,7 @@ from sklearn.ensemble import HistGradientBoostingClassifier
 from sklearn.metrics import average_precision_score as ap, roc_auc_score as auc, precision_recall_curve
 import divisions_common as D
 from step3_train import logit
-from train_divisions import prepare, disaster_weight, error_scores, PARAMS, OUT
+from train_divisions import prepare, disaster_weight, error_scores, level_table, params, PARAMS, OUT
 
 NAMES = {"fc_rain_next_3d": "Rain in next 3 days", "fc_rain_next_1d": "Rain tomorrow", "fc_rain_max_1d": "Wettest of next 3 days",
          "rain_1d": "Rain today", "rain_3d": "Rain, last 3 days", "rain_7d": "Rain, last 7 days", "rain_14d": "Rain, last 14 days",
@@ -95,6 +95,7 @@ def main():
         raw = {s: m.predict_proba(X[s])[:, 1] for s in X}
         p = b["calibrator"].predict_proba(logit(raw["test"]))[:, 1]; yt = Y["test"]; rate = yt.mean()
         E = {s: error_scores(Y[s], b["calibrator"].predict_proba(logit(raw[s]))[:, 1], weight[part[s]] if s == "train" else None) for s in raw}
+        ti, tj = np.where(part["test"]); LV = level_table(yt, p, b["levels"], ti * 100 + div["district"].astype("category").cat.codes.values[tj])
         plain = error_scores(yt, np.full(len(yt), rate))
         A = {"train": auc(Y["train"], raw["train"], sample_weight=weight[part["train"]]), "tune": auc(Y["tune"], raw["tune"]), "test": auc(yt, raw["test"])}
         # 2. more data
@@ -103,7 +104,7 @@ def main():
             r = []
             for seed in range(1 if sh == 1 else 3):
                 keep = np.isin(month, np.random.default_rng(seed).choice(months, max(3, int(len(months) * sh)), replace=False))
-                q = raw["test"] if sh == 1 else HistGradientBoostingClassifier(**PARAMS).fit(X["train"][keep], Y["train"][keep], sample_weight=sw["train"][keep]).predict_proba(X["test"])[:, 1]
+                q = raw["test"] if sh == 1 else HistGradientBoostingClassifier(**params(names)).fit(X["train"][keep], Y["train"][keep], sample_weight=sw["train"][keep]).predict_proba(X["test"])[:, 1]
                 r.append(top5(yt, q))
             got.append(float(np.mean(r)))
         # 3. alerts
@@ -139,6 +140,7 @@ def main():
 {card("Learning curve: amount of data", "Disaster days found in the riskiest 5% of test days. Still climbing at the right means more data would help.", line_chart([s*100 for s in shares], [("Found", got)], "Share of training months used", Pc, lambda v: f"{v:.0f}%", zero=True))}
 {card("Alerts on the test data", "Each cell counts division-days at amber level or higher.", f'<table class="cm"><tr><td></td><th>Disaster came</th><th>No disaster</th></tr><tr><th>Alert</th><td><b>{tp:,}</b>caught</td><td><b>{fp:,}</b>false alarms</td></tr><tr><th>No alert</th><td><b>{fn:,}</b>missed</td><td><b>{tn:,}</b>correctly quiet</td></tr></table>')}
 {card("MAE, RMSE and R²", "Error of the predicted chance (0 to 1) against what happened (0 or 1). Lower MAE and RMSE are better; R² of 1 is perfect and 0 is no better than always giving the average. Because disasters are rare, MAE and RMSE are always small here, so R² tells you more.", '<table class="t"><tr><th>Data</th><th>MAE</th><th>RMSE</th><th>R²</th></tr>' + "".join(f"<tr><td>{n}</td><td>{e['mae']:.4f}</td><td>{e['rmse']:.4f}</td><td>{round(e['r2'], 3) + 0.0:.3f}</td></tr>" for n, e in (("Training", E["train"]), ("Tuning", E["tune"]), ("Test", E["test"]), ("Test, always the average", plain))) + "</table>")}
+{card("Alert levels", "Counting that level or higher. A stricter level gives fewer false alarms but misses more. The third column also accepts a disaster elsewhere in the same district.", '<table class="t"><tr><th>Level</th><th>Alerts</th><th>Right</th><th>Right for district</th><th>Caught</th></tr>' + "".join(f"<tr><td>{k.capitalize()}</td><td>{v['alerts']:,}</td><td>{v['right'] or 0:.1%}</td><td>{v['right_in_district'] or 0:.1%}</td><td>{v['caught']:.0%}</td></tr>" for k, v in LV.items() if v["alerts"]) + "</table>")}
 {card("What it relies on", "How much the ranking score falls when one input is scrambled.", bar_chart(imp[:8], lambda v: f"{v:.3f}"))}
 {card("Are the chances honest?", "The two numbers in each row should be close.", '<table class="t"><tr><th>Risk group</th><th>Model said</th><th>Really happened</th></tr>' + "".join(f"<tr><td>{i}</td><td>{r.said:.2%}</td><td>{r.real:.2%}</td></tr>" for i, r in cal.iterrows()) + "</table>")}
 {card("Year by year", "Test days only. A steady score means it holds up over time. Years with fewer than 10 disaster days are left out.", '<table class="t"><tr><th>Year</th><th>Disaster days</th><th>AUC</th><th>Found in top 5%</th></tr>' + "".join(f"<tr><td>{a}</td><td>{n:,}</td><td>{u:.3f}</td><td>{t:.0%}</td></tr>" for a, n, u, t in years) + "</table>")}</div></article>''')

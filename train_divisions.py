@@ -4,7 +4,7 @@
     python train_divisions.py --live    the same, with learning curves drawn while it trains
     python train_divisions.py --csv     also rebuilds training_data_divisions.csv
 
-Safe days are sampled 1 in 10 for training, with weight 10, so it stays fast.
+Trains on every usable day by default (SAFE_SHARE in divisions_common.py).
 Tuning and testing always use every day."""
 import argparse, json
 from pathlib import Path
@@ -15,13 +15,37 @@ from sklearn.ensemble import HistGradientBoostingClassifier
 from sklearn.linear_model import LogisticRegression
 from sklearn.metrics import average_precision_score
 import divisions_common as D
-from step3_train import logit, risk_levels, scores, best_threshold
+from step3_train import logit, scores, best_threshold
 
 OUT = Path("models_divisions")
 
 
-PARAMS = dict(learning_rate=0.05, max_iter=250, max_leaf_nodes=15, min_samples_leaf=100,
-              l2_regularization=5, early_stopping=False, random_state=1)
+# Chosen by 4-fold cross-validation on the train and tune months: small trees, strong smoothing and
+# only 40% of the inputs per split keep it from memorising.
+PARAMS = dict(learning_rate=0.05, max_iter=250, max_leaf_nodes=6, min_samples_leaf=800, l2_regularization=50,
+              max_features=0.4, early_stopping=False, random_state=1)
+# More of any of these can never lower the risk, so the model cannot learn odd exceptions
+RISK_UP = {"rain_1d", "rain_3d", "rain_7d", "rain_14d", "rain_30d", "rain_max_7d", "wetness_index",
+           "past_rate_division", "past_rate_district", *D.FORECAST}
+
+
+def params(names):
+    return {**PARAMS, "monotonic_cst": [int(n in RISK_UP) for n in names]}
+
+
+def alert_levels(p):
+    """Chance needed for each level, so that only ALERT_SHARE of days reach it."""
+    return {k: float(np.quantile(p, 1 - v)) for k, v in D.ALERT_SHARE.items()}
+
+
+def level_table(yt, p, levels, district_day):
+    """For each level or higher: alerts, how many were right, and how many disaster days were caught."""
+    hot = set(district_day[yt == 1]); out = {}
+    for k, cut in levels.items():
+        a = p >= cut; n = int(a.sum()); near = np.fromiter((d in hot for d in district_day[a]), bool, n)
+        out[k] = {"alerts": n, "right": round(float(yt[a].mean()), 4) if n else None, "right_in_district": round(float(near.mean()), 4) if n else None,
+                  "caught": round(float(yt[a].sum() / yt.sum()), 4)}
+    return out
 
 
 def make_split(dates, y):
@@ -68,8 +92,8 @@ def prepare():
     base = D.features(w, div, dates, {})
     split = make_split(dates, y)
     any_pos = (y["flood"] == 1) | (y["landslide"] == 1)
-    sampled = any_pos | (np.random.default_rng(0).random(any_pos.shape) < 0.1)
-    weight = np.where(any_pos, 1.0, 10.0)
+    sampled = any_pos | (np.random.default_rng(0).random(any_pos.shape) < D.SAFE_SHARE)
+    weight = np.where(any_pos, 1.0, 1 / D.SAFE_SHARE)
     return div, ev, dates, y, rates, base, split, sampled, weight
 
 
@@ -86,10 +110,12 @@ def main():
     div, ev, dates, y, rates, base, split, sampled, weight = prepare()
 
     if a.csv:
-        k = sampled & (split != "") & (~np.isnan(y["flood"]) | ~np.isnan(y["landslide"]))
+        any_pos = (y["flood"] == 1) | (y["landslide"] == 1)         # the CSV keeps 1 in 10 safe days, to stay a usable size
+        csv_rows = any_pos | (np.random.default_rng(0).random(any_pos.shape) < 0.1); csv_weight = np.where(any_pos, 1, 10)
+        k = csv_rows & (split != "") & (~np.isnan(y["flood"]) | ~np.isnan(y["landslide"]))
         i, j = np.where(k)
         out = pd.DataFrame({"date": dates[i].strftime("%Y-%m-%d"), "division_id": div["division_id"].values[j],
-                            "district": div["district"].values[j], "split": split[k], "weight": weight[k].astype(int)})
+                            "district": div["district"].values[j], "split": split[k], "weight": csv_weight[k]})
         for n, v in base.items(): out[n] = v[k].astype(float).round(3)
         for h in D.HAZARDS:
             for n, v in rates[h].items(): out[f"{n}_{h}"] = v[k].astype(float).round(4)
@@ -108,20 +134,22 @@ def main():
         f = {**base, **rates[h]}; ok = ~np.isnan(y[h])
         part = {s: ok & (split == s) for s in ("train", "tune", "test")}; part["train"] &= sampled
         yy = {s: y[h][m] for s, m in part.items()}
-        i, j = np.where(part["test"]); frame = pd.DataFrame({"location_id": div["division_id"].values[j], "date": dates[i]})
+        i, j = np.where(part["test"]); dd = i * 100 + div["district"].astype("category").cat.codes.values[j]; frame = pd.DataFrame({"location_id": div["division_id"].values[j], "date": dates[i]})
         e = ev[(ev["hazard"] == h) & (ev["quality"] == "good")].rename(columns={"division_id": "location_id"})
         sw = disaster_weight(weight[part["train"]], yy["train"])
         report[h] = {"positive_rows": {s: int(v.sum()) for s, v in yy.items()}}
         for version, names in (("past_only", D.PAST), ("with_forecast", D.PAST + D.FORECAST)):
             X = lambda s: np.column_stack([f[n][part[s]] for n in names])
             if live and version == "with_forecast":
-                m = live.fit(h, PARAMS, X("train"), yy["train"], sw, X("tune"), yy["tune"], sw[yy["train"] == 1][0])
+                m = live.fit(h, params(names), X("train"), yy["train"], sw, X("tune"), yy["tune"], sw[yy["train"] == 1][0])
             else:
-                m = HistGradientBoostingClassifier(**PARAMS).fit(X("train"), yy["train"], sample_weight=sw)
+                m = HistGradientBoostingClassifier(**params(names)).fit(X("train"), yy["train"], sample_weight=sw)
             raw = {s: m.predict_proba(X(s))[:, 1] for s in ("train", "tune", "test")}
             cal = LogisticRegression().fit(logit(raw["tune"]), yy["tune"])
             q = {s: cal.predict_proba(logit(v))[:, 1] for s, v in raw.items()}
-            levels = risk_levels(yy["tune"], q["tune"])
+            levels = alert_levels(q["tune"])
+            if h in D.NO_RED:
+                levels["red"] = 2.0          # a chance can never reach 2, so never red
             r = scores(frame, pd.Series(yy["test"]), pd.Series(q["test"] >= levels["amber"]), q["test"], e)
             err = {s: error_scores(yy[s], q[s], weight[part[s]] if s == "train" else None) for s in q}
             top = np.argsort(-q["test"])[: int(0.05 * len(q["test"]))]
@@ -130,11 +158,13 @@ def main():
             cut = best_threshold(yy["tune"], f[rule][part["tune"]]); v = f[rule][part["test"]]
             b = scores(frame, pd.Series(yy["test"]), pd.Series(v >= cut), v, e)
             top = np.argsort(-v)[: int(0.05 * len(v))]; b["caught_in_top_5pct"] = round(float(yy["test"][top].sum() / yy["test"].sum()), 3)
-            report[h][version] = {"model": r, "simple_rule": {"rule": f"{rule} >= {cut:.0f} mm", **b}, "risk_levels": levels, "errors": err}
+            report[h][version] = {"model": r, "simple_rule": {"rule": f"{rule} >= {cut:.0f} mm", **b}, "risk_levels": levels, "errors": err, "by_level": level_table(yy["test"], q["test"], levels, dd)}
             joblib.dump({"model": m, "calibrator": cal, "features": names, "levels": levels, "hazard": h, "split": D.SPLIT}, OUT / f"{h}_{version}.joblib")
         print(f"\n{h.upper()}  positive rows {report[h]['positive_rows']}")
         print(pd.DataFrame({f"{v} / {k}": {c: report[h][v][k][c] for c in ("pr_auc", "caught_in_top_5pct", "events_warned", "false_alarm_ratio")}
                             for v in ("past_only", "with_forecast") for k in ("model", "simple_rule")}).T.to_string())
+        print("\nAlert levels (with_forecast model, test data)")
+        print(pd.DataFrame(report[h]["with_forecast"]["by_level"]).T.to_string())
         print("\nMAE, RMSE, R2 (with_forecast model)")
         print(pd.DataFrame(report[h]["with_forecast"]["errors"]).T.round(4).to_string())
     (OUT / "report.json").write_text(json.dumps({"split": D.SPLIT, **report}, indent=2))

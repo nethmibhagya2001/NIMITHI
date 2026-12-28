@@ -20,17 +20,29 @@ The demo uses invented data and takes about a minute. If it ends with "Demo fini
 ## Division-level version (recommended)
 Works on 330 divisional secretariat areas instead of 25 districts. Everything it needs is in `data_divisions/`.
 
-    python train_divisions.py            about 1 minute; results in models_divisions/report.json
+    python train_divisions.py            about 1-2 minutes; results in models_divisions/report.json
     python train_divisions.py --live     the same, with learning curves drawn while it trains
-    python evaluate_divisions.py         is it well trained? About 4 minutes; open training_report.html
+    python evaluate_divisions.py         is it well trained? About 5 minutes; open training_report.html
     python predict_divisions.py          today's risk, as CSV and GeoJSON
-    python predict_divisions.py --date 2024-06-01      replay a past day
+    python predict_divisions.py --date 2017-05-23      replay a past day
+
+### Web app
+
+    python -m pip install flask          once
+    python web_app.py                    opens http://127.0.0.1:5000 in your browser
+
+- **Today** downloads the live forecast (internet needed) and keeps it for 3 hours. Past days work without internet.
+- For a past day, black dots show where a disaster really started. The page also says if the model had already learned from that month.
+- `web_app.py` makes the predictions. The pages are in `web/`: `index.html`, `style.css`, `app.js` and the division boundaries. Leaflet (BSD-2) is included in `web/vendor/`.
+- The app uses the files in `models_divisions/`. After new training, refresh the page.
+- It is made to run on your own computer. Do not put it on a public server as it is.
 
 - To add a disaster, add a row to `data_divisions/division_events.csv`, copying `division_id` from `divisions.csv`, with quality `good`.
 - `python train_divisions.py --csv` rebuilds `training_data_divisions.csv`. It holds every disaster day and 1 in 10 safe days. If you use it with another tool, pass the `weight` column as the sample weight and keep the `split` column (train / tune / test).
 - Ten recently created divisions were joined with the older one they came from or lie next to, so records match across the years.
 - Weather: 25 points from 2003 and 66 points from 2014 (Open-Meteo ERA5, CC BY 4.0, via github.com/X-355/lanka-weather, MIT). Each division uses its 4 nearest points. Division boundaries: Survey Department of Sri Lanka and OCHA (CC BY-IGO).
 - The data is split at random by month: about 70% train, 15% tune, 15% test. Change `SPLIT` in `divisions_common.py` to `random_rows` or `time` for another way; the file explains each one. Train again after changing it.
+- Alert levels: the riskiest 5% of division-days are yellow, 1% amber and 0.2% red. Change `ALERT_SHARE` in `divisions_common.py`, then train again. Landslides have no red level yet, because it was not reliable.
 - `*_past_only` models use no forecast. `*_with_forecast` models were tested with the rain that really fell, so expect live results between the two.
 
 The rest of this guide is the district version.
