@@ -4,7 +4,7 @@
     python web_app.py                  then open http://127.0.0.1:5000
 
 Uses the models saved by train_divisions.py. Train again and the app picks up the new models by itself."""
-import json, threading, time, webbrowser
+import json, os, threading, time, webbrowser
 from pathlib import Path
 import joblib
 import numpy as np
@@ -12,6 +12,7 @@ import pandas as pd
 import requests
 from flask import Flask, jsonify, request
 import divisions_common as D
+import live_sources as live
 from step3_train import logit
 from train_divisions import make_split
 
@@ -104,7 +105,8 @@ def clean(v, digits=4):
 
 @app.get("/")
 def home():
-    return app.send_static_file("index.html")
+    """The React page, built from frontend/. Without a build, the older plain page."""
+    return app.send_static_file("ui/index.html" if (WEB / "ui/index.html").exists() else "index.html")
 
 
 @app.get("/api/info")
@@ -139,6 +141,23 @@ def risk():
     return jsonify(date=str(day.date()), live=not text, part=part, note=note, divisions=rows)
 
 
+@app.get("/api/weather")
+def weather_now():
+    """Live weather, the nearest river gauge and the official landslide warning for one division."""
+    j = np.where(div["division_id"].values == request.args.get("division", ""))[0]
+    if not len(j):
+        raise Problem("This division was not found.")
+    r = div.iloc[int(j[0])]; w = live.weather(r["division_id"], r["latitude"], r["longitude"]); b = live.warnings()
+    return jsonify(weather=w, gauge=live.nearest_gauge(float(r["latitude"]), float(r["longitude"])), rivers_ok=live.rivers() is not None,
+                   warning=b and {"date": b["date"], "days": b["days"], "level": b["levels"].get(r["division_id"], 0)})
+
+
+@app.get("/api/official")
+def official():
+    """All river gauges and the newest landslide bulletin, for the map."""
+    return jsonify(rivers=live.rivers(), warnings=live.warnings())
+
+
 @app.get("/api/results")
 def results():
     f = MODELS / "report.json"
@@ -159,5 +178,6 @@ def problem(e):
 
 if __name__ == "__main__":
     print("Nimithi is ready: http://127.0.0.1:5000   (press Ctrl+C here to stop)")
-    threading.Timer(1, lambda: webbrowser.open("http://127.0.0.1:5000")).start()
-    app.run(host="127.0.0.1", port=5000)
+    if not os.environ.get("NIMITHI_NO_BROWSER"):
+        threading.Timer(1, lambda: webbrowser.open("http://127.0.0.1:5000")).start()
+    app.run(host="127.0.0.1", port=5000, threaded=True)

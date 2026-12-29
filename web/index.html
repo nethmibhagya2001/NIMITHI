@@ -3,49 +3,76 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#07111d">
 <title>Nimithi: flood and landslide early signs</title>
+<link rel="icon" href="/web/logo.svg" type="image/svg+xml">
 <link rel="stylesheet" href="/web/vendor/leaflet.css">
 <link rel="stylesheet" href="/web/style.css">
 </head>
-<body>
-<header>
-  <h1>Nimithi <span lang="si">නිමිති</span></h1>
-  <nav aria-label="Pages">
-    <button id="tab-map" aria-pressed="true">Risk map</button>
-    <button id="tab-results" aria-pressed="false">Model results</button>
-  </nav>
-  <p class="warn">Student project, not an official warning. In danger, follow the DMC: call 117.</p>
-</header>
+<body class="loading">
+<svg width="0" height="0" class="defs" aria-hidden="true"><defs>
+  <symbol id="island" viewBox="0 0 105 165"><path pathLength="1" d="M7.7,33.7 11.2,32.1 15.9,33.3 19.3,38.7 23.7,35.6 26.8,27.5 24.1,20.7 29.4,16.7 24.1,10.2 21.5,12.3 17.4,11.4 16.1,13.5 12.6,12.7 12.5,11.6 16.2,10.7 16.5,5.6 31.9,2.9 36.5,9.6 54.5,24.7 60.9,37.5 71.0,50.6 71.8,54.9 70.0,57.8 76.1,57.0 81.1,75.8 84.1,77.4 85.2,83.3 93.4,93.3 96.6,104.6 97.2,116.9 90.2,138.0 75.0,150.3 45.7,161.6 31.7,158.1 24.5,150.5 14.9,120.0 16.8,118.7 14.0,89.9 9.7,68.7 13.4,61.6 12.5,65.4 14.1,64.6 14.4,67.3 20.3,47.6 16.9,37.2 11.9,33.8Z"/></symbol>
+  <symbol id="mark" viewBox="0 0 200 200"><g fill="none" stroke="currentColor" stroke-linejoin="round" stroke-linecap="round">
+    <use href="#island" x="58" y="26" width="94" height="148" stroke-width="3.4"/>
+    <path stroke-width="3.4" d="M86 118a19 19 0 0 1 38 0"/><path stroke-width="3.4" opacity=".65" d="M74 118a31 31 0 0 1 62 0"/><circle cx="105" cy="120" r="5" fill="currentColor" stroke="none"/></g></symbol>
+</defs></svg>
 
-<main id="page-map">
-  <div id="map" role="application" aria-label="Map of 330 divisions coloured by alert level"></div>
-  <aside aria-label="Risk details">
-    <div class="controls">
-      <div class="switch" role="group" aria-label="Hazard">
-        <button data-hazard="flood" aria-pressed="true">Floods</button>
-        <button data-hazard="landslide" aria-pressed="false">Landslides</button>
+<div id="loader" role="status" aria-live="polite">
+  <div class="loader-mark" aria-hidden="true">
+    <i></i><i></i><i></i>
+    <svg viewBox="0 0 105 165"><path class="trace" pathLength="1" d="M7.7,33.7 11.2,32.1 15.9,33.3 19.3,38.7 23.7,35.6 26.8,27.5 24.1,20.7 29.4,16.7 24.1,10.2 21.5,12.3 17.4,11.4 16.1,13.5 12.6,12.7 12.5,11.6 16.2,10.7 16.5,5.6 31.9,2.9 36.5,9.6 54.5,24.7 60.9,37.5 71.0,50.6 71.8,54.9 70.0,57.8 76.1,57.0 81.1,75.8 84.1,77.4 85.2,83.3 93.4,93.3 96.6,104.6 97.2,116.9 90.2,138.0 75.0,150.3 45.7,161.6 31.7,158.1 24.5,150.5 14.9,120.0 16.8,118.7 14.0,89.9 9.7,68.7 13.4,61.6 12.5,65.4 14.1,64.6 14.4,67.3 20.3,47.6 16.9,37.2 11.9,33.8Z"/><circle cx="50" cy="100" r="3.2"/></svg>
+  </div>
+  <p class="loader-name"><span lang="si">නිමිති</span><b>Nimithi</b></p>
+  <div class="loader-bar"><span id="loader-fill"></span></div>
+  <p id="loader-text">Opening the map</p>
+</div>
+
+<div id="scene" aria-hidden="true"><div class="sun"></div><svg id="hills" viewBox="0 0 1600 520" preserveAspectRatio="none"></svg><canvas id="rainfall"></canvas></div>
+
+<div id="app">
+  <nav class="rail glass" aria-label="Pages">
+    <button class="brand" id="brand" aria-label="Nimithi, open the map"><svg><use href="#mark"/></svg><span><b lang="si">නිමිති</b><small>Nimithi</small></span></button>
+    <button class="go" data-page="map" aria-current="page"><svg viewBox="0 0 24 24"><path d="M9 4 3 6.5v13L9 17l6 2.5 6-2.5v-13L15 6.5 9 4Zm0 0v13m6-10.5v13"/></svg>Map</button>
+    <button class="go" data-page="dash"><svg viewBox="0 0 24 24"><path d="M4 13h6V4H4v9Zm0 7h6v-4H4v4Zm10 0h6v-9h-6v9Zm0-16v4h6V4h-6Z"/></svg>Division</button>
+    <button class="go" data-page="results"><svg viewBox="0 0 24 24"><path d="M4 20V10m5.3 10V4m5.4 16v-7M20 20V7"/></svg>Model results</button>
+    <div class="help"><p>In danger, call the Disaster Management Centre</p><a href="tel:117">117</a><p class="fine">Nimithi is a student project, not an official warning.</p></div>
+  </nav>
+
+  <main id="page-map">
+    <div id="map" role="application" aria-label="Map of the 330 divisions of Sri Lanka, coloured by alert level"></div>
+    <div class="top">
+      <div class="search glass" id="search-map"></div>
+      <div class="switch glass" role="group" aria-label="Hazard shown on the map">
+        <button data-hazard="flood" aria-pressed="true">Floods</button><button data-hazard="landslide" aria-pressed="false">Landslides</button>
       </div>
-      <div class="day">
-        <button id="today">Today</button>
-        <label>or a past day <input type="date" id="date"></label>
-      </div>
-      <label class="examples">Example days
-        <select id="examples">
-          <option value="">Choose one</option>
+    </div>
+    <div id="legend" class="glass"></div>
+    <div id="hover" class="glass" hidden></div>
+    <aside class="panel glass" aria-label="Alerts">
+      <section id="summary" aria-live="polite"></section>
+      <section id="list"></section>
+      <section class="replay">
+        <h3>Look at another day</h3>
+        <div><button id="today" aria-pressed="true">Today</button><input type="date" id="date" aria-label="A past day"></div>
+        <select id="examples" aria-label="Example days">
+          <option value="">Example days</option>
           <option value="2017-05-23">23 May 2017: a good day for the model</option>
           <option value="2015-09-26">26 Sep 2015: another good day</option>
           <option value="2025-01-16">16 Jan 2025: a mixed day</option>
           <option value="2008-10-18">18 Oct 2008: many false alarms</option>
         </select>
-      </label>
-    </div>
-    <section id="summary" aria-live="polite"></section>
-    <section id="detail" hidden></section>
-    <section id="list"></section>
-  </aside>
-</main>
+      </section>
+      <p class="help-mobile note">Nimithi is a student project, not an official warning. In danger, call the DMC: <a href="tel:117">117</a></p>
+    </aside>
+  </main>
 
-<main id="page-results" hidden></main>
+  <main id="page-dash" hidden>
+    <div class="top"><button id="back" class="glass"><svg viewBox="0 0 24 24"><path d="m14 6-6 6 6 6"/></svg>Map</button><div class="search glass" id="search-dash"></div></div>
+    <div id="dash"></div>
+  </main>
+
+  <main id="page-results" hidden></main>
+</div>
 <script src="/web/vendor/leaflet.js"></script>
 <script src="/web/app.js"></script>
 </body>
