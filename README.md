@@ -45,15 +45,17 @@ Your browser opens `http://127.0.0.1:5000`. The trained models are already in `m
 
 ## Web interface
 
-The web app has two pages: a **risk map** and the **model results**. It runs on your own computer.
+The web app has three pages: a **risk map**, a **division dashboard** and the **model results**. It runs on your own computer. Pointing at a division on the map makes it grow and shows its weather and risk.
 
-**Replay a past day.** Colours show the alert level, and black dots show where a disaster really started. The page counts how many alerts were right, and says if the model had already learned from that month. Past days work without the internet.
+The pictures below are from the earlier design.
+
+**Replay a past day.** Colours show the alert level, and white dots show where a disaster really started. The page counts how many alerts were right, and says if the model had already learned from that month. Past days work without the internet.
 
 **See today's risk.** The *Today* button downloads the live forecast from Open-Meteo and makes a new prediction. This picture is from 28 December 2026.
 
 ![Live prediction for 28 December 2026, with red and amber flood alerts in the east](docs/images/web_today.png)
 
-**Open a division.** Click the map or search for a name to see its chance, daily rain and past disasters.
+**Open a division.** Click the map or search for a name (English, Sinhala or Tamil) to see its flood and landslide risk, live weather, 7-day forecast, nearest river gauge, official landslide warning, daily rain and past disasters.
 
 ![Details for Ratnapura: amber alert, a 10.7% chance and a chart of daily rain](docs/images/web_division.png)
 
@@ -64,7 +66,10 @@ The web app has two pages: a **risk map** and the **model results**. It runs on 
 How it is built:
 
 - `web_app.py` is a small Flask server. It loads the trained models, prepares the 21 inputs and sends the results to the page.
-- `web/` holds the page itself: `index.html`, `style.css`, `app.js` and the division boundaries. Leaflet is included, so the map needs no internet.
+- `frontend/` holds the source of the page: React and TypeScript, built with Vite. It uses Motion for animation, Recharts for the charts and D3 for moving the map.
+- `web/ui/` is the built page that the server opens, so you do not need Node.js to run the app. `web/` also holds the division boundaries and the older plain page, which opens only if `web/ui/` is missing.
+- To change the page, keep `python web_app.py` running, then in `frontend/` run `npm install` once and `npm run dev`. It opens at `http://localhost:5173`. Run `npm run build` when you are done.
+- `live_sources.py` reads the live weather, the river gauges and the official landslide bulletin. These are only shown on the page; the model does not use them.
 - The live forecast is kept for 3 hours. If the connection is lost, the app can use it for up to a day.
 - After new training, refresh the page and the app uses the new models.
 - The server is made for one computer. Do not put it on the public internet as it is.
@@ -217,7 +222,8 @@ All numbers are also in the notebook [`Nimithi_Results.ipynb`](Nimithi_Results.i
 
 | File or folder | Purpose |
 | --- | --- |
-| `web_app.py`, `web/` | The web app |
+| `web_app.py`, `live_sources.py`, `web/` | The web app server and the built page |
+| `frontend/` | React source code of the page |
 | `train_divisions.py`, `divisions_common.py` | Training, inputs, answers and data split |
 | `live_curves.py` | Learning curves while training |
 | `predict_divisions.py` | Predictions as files |
@@ -247,8 +253,9 @@ All numbers are also in the notebook [`Nimithi_Results.ipynb`](Nimithi_Results.i
 
 - Disasters: [DesInventar](https://www.desinventar.net), and Disaster Management Centre reports through [nuuuwan/lk_dmc](https://github.com/nuuuwan/lk_dmc)
 - Weather: [Open-Meteo](https://open-meteo.com) (CC BY 4.0), with past data through [X-355/lanka-weather](https://github.com/X-355/lanka-weather) (MIT). The free Open-Meteo service is for non-commercial use.
+- Shown live in the web app: river levels from the Irrigation Department and landslide warnings from the Disaster Management Centre
 - Boundaries: Survey Department of Sri Lanka and OCHA (CC BY-IGO)
 - Height and slope, tested only: [Terrain Tiles](https://registry.opendata.aws/terrain-tiles)
-- Map library: [Leaflet](https://leafletjs.com) (BSD-2)
+- Web page: [React](https://react.dev), [Motion](https://motion.dev), [Recharts](https://recharts.org) (MIT), [D3](https://d3js.org) and [Lucide](https://lucide.dev) icons (ISC). The older page uses [Leaflet](https://leafletjs.com) (BSD-2)
 
 An AI assistant, Claude, helped with the code, the data preparation, the tests, the web app and this guide.
